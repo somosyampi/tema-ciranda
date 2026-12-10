@@ -5743,6 +5743,13 @@ button.gallery-main:enabled {
   }
 }
 
+@media (min-width: 600px) and (max-width: 899.98px) {
+  .gallery-main {
+    aspect-ratio: 4 / 3;
+    max-height: 60vh;
+  }
+}
+
 @media (min-width: 900px) {
   .product {
     grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
