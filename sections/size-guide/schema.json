@@ -1,6 +1,6 @@
 {
   "name": "Qual tamanho escolher?",
-  "icon": "list-numbers",
+  "icon": "table",
   "pages": [
     "product",
     "landing",
