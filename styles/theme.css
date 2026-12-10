@@ -188,7 +188,8 @@ h2,
 h3 {
   font-family: var(--heading);
   font-weight: var(--heading-weight, 600);
-  line-height: 1.1;
+  /* Abaixo de 1.2, o acento das maiúsculas da Fredoka 700 encosta na cedilha ou na perna do p, q e y da linha de cima. */
+  line-height: 1.2;
   letter-spacing: calc(var(--heading-tracking, -1) * 0.01em);
   text-transform: var(--heading-case, none);
   text-wrap: balance;
@@ -1598,7 +1599,7 @@ body:has(main > yampi-section:first-of-type > .hero[data-style='bubble'][data-wi
 }
 
 .menu-logo {
-  font: 600 22px / 1 var(--heading);
+  font: 600 22px / 1.2 var(--heading);
 }
 
 .menu-ages {
@@ -1797,7 +1798,6 @@ body:has(main > yampi-section:first-of-type > .hero[data-style='bubble'][data-wi
 .hero-text h2 {
   max-width: 15ch;
   font-size: var(--h1);
-  line-height: 1.04;
 }
 
 .hero-text .lede {
@@ -2703,7 +2703,7 @@ body:has(main > yampi-section:first-of-type > .hero[data-style='bubble'][data-wi
 }
 
 .ages-label {
-  font: var(--heading-weight, 600) calc(1.25rem * var(--hs)) / 1.15 var(--heading);
+  font: var(--heading-weight, 600) calc(1.25rem * var(--hs)) / 1.2 var(--heading);
 }
 
 .ages-caption {
@@ -3218,7 +3218,7 @@ body:has(main > yampi-section:first-of-type > .hero[data-style='bubble'][data-wi
   border-radius: 999px;
   background: var(--c-coral);
   color: var(--c-on-play);
-  font: 700 14px / 1 var(--heading);
+  font: 700 14px / 1.2 var(--heading);
   rotate: -6deg;
 }
 
@@ -3876,7 +3876,7 @@ body:has(main > yampi-section:first-of-type > .hero[data-style='bubble'][data-wi
 
 .seal-unit {
   position: relative;
-  font: 700 clamp(1.25rem, 1rem + 0.6vw, 1.6rem) / 1 var(--heading);
+  font: 700 clamp(1.25rem, 1rem + 0.6vw, 1.6rem) / 1.2 var(--heading);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -5992,7 +5992,6 @@ button.gallery-main:enabled {
 
 .product-info h1 {
   font-size: calc(clamp(1.9rem, 1.45rem + 1.5vw, 2.85rem) * var(--hs));
-  line-height: 1.08;
 }
 
 .product-rating {
@@ -7909,7 +7908,7 @@ body:has(main[data-edge='straight']) .site-footer::before {
 
 .footer-logo {
   position: relative;
-  font: 600 26px / 1.1 var(--heading);
+  font: 600 26px / 1.2 var(--heading);
 }
 
 .footer-logo:has(img) {
@@ -8790,7 +8789,7 @@ main[data-lp='bands'] > yampi-section:nth-of-type(even) > .block[data-scheme='bg
 }
 
 .bundle-count span {
-  font: 600 16px / 1 var(--heading);
+  font: 600 16px / 1.2 var(--heading);
 }
 
 .bundle-gift {
