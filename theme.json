@@ -1,6 +1,6 @@
 {
   "name": "Ciranda",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "model": 2,
   "hosts": {
     "frame": [
@@ -50,7 +50,7 @@
       "estilos-prontos"
     ],
     "changes": [
-      "Primeira versão do tema, com compra por idade e por tamanho, tabela de medidas, kits que economizam e landing pages."
+      "Mais espaço entre as linhas dos títulos: os acentos e as cedilhas não se encostam mais quando o título ocupa duas linhas ou mais."
     ],
     "demo": "https://tema-ciranda.yampi-store.com",
     "images": [
