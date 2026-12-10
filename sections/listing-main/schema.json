@@ -1,0 +1,201 @@
+{
+  "name": "Vitrine",
+  "icon": "collections-grid",
+  "pages": [
+    "listing"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "head_style",
+      "type": "select",
+      "label": "Topo",
+      "options": [
+        {
+          "value": "band",
+          "label": "Faixa colorida"
+        },
+        {
+          "value": "plain",
+          "label": "Simples"
+        }
+      ],
+      "display": "buttons",
+      "group": "Topo",
+      "default": "band"
+    },
+    {
+      "id": "title_align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "options": [
+        {
+          "value": "left",
+          "label": "Esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Centro"
+        }
+      ],
+      "display": "buttons",
+      "group": "Topo",
+      "default": "left"
+    },
+    {
+      "id": "show_breadcrumbs",
+      "type": "boolean",
+      "label": "Trilha de navegação",
+      "group": "Topo",
+      "default": true
+    },
+    {
+      "id": "show_count",
+      "type": "boolean",
+      "label": "Quantidade de produtos",
+      "group": "Topo",
+      "default": true
+    },
+    {
+      "id": "show_subcategories",
+      "type": "boolean",
+      "label": "Atalhos para as subcategorias",
+      "group": "Topo",
+      "help": "Nas categorias que têm subcategorias.",
+      "default": true
+    },
+    {
+      "id": "columns",
+      "type": "number",
+      "label": "Produtos por linha no computador",
+      "min": 2,
+      "max": 5,
+      "step": 1,
+      "default": 4,
+      "group": "Produtos"
+    },
+    {
+      "id": "columns_mobile",
+      "type": "number",
+      "label": "Produtos por linha no celular",
+      "min": 1,
+      "max": 2,
+      "step": 1,
+      "default": 2,
+      "group": "Produtos"
+    },
+    {
+      "id": "filters_open",
+      "type": "select",
+      "label": "Grupos abertos",
+      "options": [
+        {
+          "value": "all",
+          "label": "Todos"
+        },
+        {
+          "value": "3",
+          "label": "Os 3 primeiros"
+        },
+        {
+          "value": "2",
+          "label": "Os 2 primeiros"
+        },
+        {
+          "value": "1",
+          "label": "Só o primeiro"
+        },
+        {
+          "value": "0",
+          "label": "Nenhum"
+        }
+      ],
+      "help": "Os outros grupos começam fechados. Onde os filtros aparecem fica nas configurações do tema.",
+      "default": "all",
+      "group": "Filtros"
+    },
+    {
+      "id": "filters_exclusive",
+      "type": "boolean",
+      "label": "Um grupo aberto por vez",
+      "help": "Abrir um grupo fecha o que estava aberto.",
+      "default": false,
+      "group": "Filtros"
+    },
+    {
+      "id": "filter_brands",
+      "type": "boolean",
+      "label": "Filtro de marca",
+      "default": true,
+      "group": "Filtros"
+    },
+    {
+      "id": "filter_categories",
+      "type": "boolean",
+      "label": "Filtro de categorias",
+      "default": true,
+      "group": "Filtros"
+    },
+    {
+      "id": "sort_best_sellers",
+      "type": "boolean",
+      "label": "Mais vendidos",
+      "default": true,
+      "group": "Ordenações"
+    },
+    {
+      "id": "sort_newest",
+      "type": "boolean",
+      "label": "Novidades",
+      "default": true,
+      "group": "Ordenações"
+    },
+    {
+      "id": "sort_rating",
+      "type": "boolean",
+      "label": "Melhor avaliação",
+      "default": true,
+      "group": "Ordenações"
+    },
+    {
+      "id": "sort_lowest_price",
+      "type": "boolean",
+      "label": "Menor preço",
+      "default": true,
+      "group": "Ordenações"
+    },
+    {
+      "id": "sort_highest_price",
+      "type": "boolean",
+      "label": "Maior preço",
+      "default": true,
+      "group": "Ordenações"
+    },
+    {
+      "id": "show_description",
+      "type": "boolean",
+      "label": "Descrição da categoria ou coleção",
+      "help": "Só na primeira página.",
+      "default": true,
+      "group": "Descrição"
+    },
+    {
+      "id": "description_position",
+      "type": "select",
+      "label": "Posição da descrição",
+      "options": [
+        {
+          "value": "top",
+          "label": "No topo"
+        },
+        {
+          "value": "bottom",
+          "label": "No fim"
+        }
+      ],
+      "display": "buttons",
+      "default": "top",
+      "group": "Descrição"
+    }
+  ]
+}

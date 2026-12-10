@@ -1,0 +1,165 @@
+{
+  "name": "Kits que economizam",
+  "icon": "shirts-plus",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "default": "Leve mais, pague menos",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Kits que economizam",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title_mark",
+      "type": "text",
+      "label": "Destaque do título",
+      "help": "Um trecho do título que ganha o sublinhado colorido. Escreva igual ao título.",
+      "default": "economizam",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "default": "Bodies, pijamas e conjuntos em kits com preço especial. Ótimos para o enxoval e para presentear.",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "collection",
+      "type": "collection",
+      "label": "Coleção de kits",
+      "products": 6,
+      "group": "Conteúdo",
+      "help": "Uma coleção com os produtos de kit da loja. A economia sai do preço de cada um."
+    },
+    {
+      "id": "badge",
+      "type": "text",
+      "label": "Selo na foto",
+      "group": "Conteúdo",
+      "default": "Kit"
+    },
+    {
+      "id": "button",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Conteúdo",
+      "default": "Ver o kit"
+    },
+    {
+      "id": "link_label",
+      "type": "text",
+      "label": "Texto do link",
+      "group": "Conteúdo",
+      "help": "Vazio, o link não aparece.",
+      "default": "Ver todos os kits"
+    },
+    {
+      "id": "link",
+      "type": "url",
+      "label": "Link",
+      "group": "Conteúdo",
+      "help": "Vazio, leva à página da coleção."
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "side",
+          "label": "Texto ao lado"
+        },
+        {
+          "value": "top",
+          "label": "Texto em cima"
+        }
+      ],
+      "display": "buttons",
+      "group": "Layout",
+      "default": "side"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "sky",
+          "label": "Cor alegre 1"
+        },
+        {
+          "value": "sun",
+          "label": "Cor alegre 2"
+        },
+        {
+          "value": "coral",
+          "label": "Cor alegre 3"
+        },
+        {
+          "value": "leaf",
+          "label": "Cor alegre 4"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "group": "Estilo",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções.",
+      "default": "sun"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "display": "buttons",
+      "group": "Estilo",
+      "default": "m"
+    }
+  ]
+}

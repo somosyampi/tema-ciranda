@@ -1,0 +1,282 @@
+{
+  "name": "Compre por idade",
+  "icon": "grid-2-plus",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "default": "Para cada fase",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Compre por idade",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title_mark",
+      "type": "text",
+      "label": "Destaque do título",
+      "help": "Um trecho do título que ganha o sublinhado colorido. Escreva igual ao título.",
+      "default": "idade",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Idades",
+      "fields": [
+        {
+          "id": "label",
+          "type": "text",
+          "label": "Idade"
+        },
+        {
+          "id": "caption",
+          "type": "text",
+          "label": "Legenda"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        },
+        {
+          "id": "color",
+          "type": "select",
+          "label": "Cor",
+          "options": [
+            {
+              "value": "sky",
+              "label": "Cor alegre 1"
+            },
+            {
+              "value": "sun",
+              "label": "Cor alegre 2"
+            },
+            {
+              "value": "coral",
+              "label": "Cor alegre 3"
+            },
+            {
+              "value": "leaf",
+              "label": "Cor alegre 4"
+            }
+          ],
+          "default": "sky"
+        },
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Desenho",
+          "options": [
+            {
+              "value": "cloud",
+              "label": "Nuvem",
+              "image": "/editor/desenho-cloud.svg"
+            },
+            {
+              "value": "sun",
+              "label": "Sol",
+              "image": "/editor/desenho-sun.svg"
+            },
+            {
+              "value": "star",
+              "label": "Estrela",
+              "image": "/editor/desenho-star.svg"
+            },
+            {
+              "value": "spark",
+              "label": "Brilho",
+              "image": "/editor/desenho-spark.svg"
+            },
+            {
+              "value": "moon",
+              "label": "Lua",
+              "image": "/editor/desenho-moon.svg"
+            },
+            {
+              "value": "heart",
+              "label": "Coração",
+              "image": "/editor/desenho-heart.svg"
+            },
+            {
+              "value": "balloon",
+              "label": "Balão",
+              "image": "/editor/desenho-balloon.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Presente",
+              "image": "/editor/desenho-gift.svg"
+            }
+          ],
+          "display": "images",
+          "default": "cloud"
+        },
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Foto",
+          "help": "Sem foto, aparece o desenho."
+        }
+      ],
+      "max": 6,
+      "group": "Conteúdo",
+      "default": [
+        {
+          "label": "RN a 3 meses",
+          "caption": "Recém-nascido",
+          "link": "/busca?q=recem-nascido",
+          "color": "sky",
+          "icon": "cloud"
+        },
+        {
+          "label": "3 a 24 meses",
+          "caption": "Bebê",
+          "link": "/busca?q=bebe",
+          "color": "sun",
+          "icon": "sun"
+        },
+        {
+          "label": "2 a 6 anos",
+          "caption": "Pequenos",
+          "link": "/busca?q=infantil",
+          "color": "coral",
+          "icon": "star"
+        },
+        {
+          "label": "7 a 12 anos",
+          "caption": "Crescidos",
+          "link": "/busca?q=juvenil",
+          "color": "leaf",
+          "icon": "balloon"
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Formato",
+      "options": [
+        {
+          "value": "circles",
+          "label": "Círculos"
+        },
+        {
+          "value": "cards",
+          "label": "Cartões"
+        },
+        {
+          "value": "pills",
+          "label": "Botões"
+        }
+      ],
+      "display": "buttons",
+      "default": "circles",
+      "group": "Layout"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento",
+      "options": [
+        {
+          "value": "left",
+          "label": "Esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Centro"
+        }
+      ],
+      "display": "buttons",
+      "group": "Layout",
+      "default": "center"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "sky",
+          "label": "Cor alegre 1"
+        },
+        {
+          "value": "sun",
+          "label": "Cor alegre 2"
+        },
+        {
+          "value": "coral",
+          "label": "Cor alegre 3"
+        },
+        {
+          "value": "leaf",
+          "label": "Cor alegre 4"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "group": "Estilo",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções.",
+      "default": "bg"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "display": "buttons",
+      "group": "Estilo",
+      "default": "m"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Compre junto",
+  "icon": "shirts-plus",
+  "pages": [
+    "product"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Combina com"
+    },
+    {
+      "id": "style",
+      "type": "select",
+      "label": "Estilo",
+      "options": [
+        {
+          "value": "cards",
+          "label": "Em destaque"
+        },
+        {
+          "value": "plain",
+          "label": "Simples"
+        }
+      ],
+      "display": "buttons",
+      "default": "cards"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "display": "buttons",
+      "group": "Estilo",
+      "default": "m"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "name": "Vídeo",
+  "icon": "youtube",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title_mark",
+      "type": "text",
+      "label": "Destaque do título",
+      "help": "Um trecho do título que ganha o sublinhado colorido. Escreva igual ao título.",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "url",
+      "type": "url",
+      "label": "Link do vídeo no YouTube",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "width",
+      "type": "select",
+      "label": "Largura",
+      "options": [
+        {
+          "value": "contained",
+          "label": "Contida"
+        },
+        {
+          "value": "full",
+          "label": "Tela cheia"
+        }
+      ],
+      "display": "buttons",
+      "group": "Layout",
+      "default": "contained"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "sky",
+          "label": "Cor alegre 1"
+        },
+        {
+          "value": "sun",
+          "label": "Cor alegre 2"
+        },
+        {
+          "value": "coral",
+          "label": "Cor alegre 3"
+        },
+        {
+          "value": "leaf",
+          "label": "Cor alegre 4"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "group": "Estilo",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções.",
+      "default": "bg"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "display": "buttons",
+      "group": "Estilo",
+      "default": "m"
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "name": "Banner principal",
+  "icon": "principal-banner",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "banners",
+      "type": "banners",
+      "label": "Banners",
+      "max": 5,
+      "help": "Com mais de um, eles passam de lado. Sem banner, aparece o céu desenhado do tema. O estilo fica nas configurações do tema."
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Selo",
+      "default": "Nova coleção",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Roupinhas que acompanham cada fase",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title_mark",
+      "type": "text",
+      "label": "Destaque do título",
+      "help": "Um trecho do título que ganha o sublinhado colorido. Escreva igual ao título.",
+      "default": "cada fase",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "default": "Algodão macio, cores alegres e tamanhos do RN aos 12 anos. Do primeiro body à volta às aulas.",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "chips",
+      "type": "list",
+      "label": "Garantias embaixo dos botões",
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "truck",
+              "label": "Entrega",
+              "image": "/icons/truck.svg"
+            },
+            {
+              "value": "package",
+              "label": "Pacote",
+              "image": "/icons/package.svg"
+            },
+            {
+              "value": "return",
+              "label": "Troca",
+              "image": "/icons/return.svg"
+            },
+            {
+              "value": "card",
+              "label": "Cartão",
+              "image": "/icons/card.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pix",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "barcode",
+              "label": "Boleto",
+              "image": "/icons/barcode.svg"
+            },
+            {
+              "value": "lock",
+              "label": "Compra segura",
+              "image": "/icons/lock.svg"
+            },
+            {
+              "value": "shield",
+              "label": "Garantia",
+              "image": "/icons/shield.svg"
+            },
+            {
+              "value": "chat",
+              "label": "Atendimento",
+              "image": "/icons/chat.svg"
+            },
+            {
+              "value": "phone",
+              "label": "Telefone",
+              "image": "/icons/phone.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Presente",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Prazo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "star",
+              "label": "Estrela",
+              "image": "/icons/star.svg"
+            },
+            {
+              "value": "heart",
+              "label": "Coração",
+              "image": "/icons/heart.svg"
+            },
+            {
+              "value": "leaf",
+              "label": "Natural",
+              "image": "/icons/leaf.svg"
+            },
+            {
+              "value": "cloud",
+              "label": "Macio",
+              "image": "/icons/cloud.svg"
+            },
+            {
+              "value": "sun",
+              "label": "Sol",
+              "image": "/icons/sun.svg"
+            },
+            {
+              "value": "moon",
+              "label": "Hora de dormir",
+              "image": "/icons/moon.svg"
+            },
+            {
+              "value": "balloon",
+              "label": "Festa",
+              "image": "/icons/balloon.svg"
+            },
+            {
+              "value": "shirt",
+              "label": "Roupa",
+              "image": "/icons/shirt.svg"
+            },
+            {
+              "value": "ruler",
+              "label": "Medidas",
+              "image": "/icons/ruler.svg"
+            },
+            {
+              "value": "hanger",
+              "label": "Cabide",
+              "image": "/icons/hanger.svg"
+            },
+            {
+              "value": "pencil",
+              "label": "Escola",
+              "image": "/icons/pencil.svg"
+            },
+            {
+              "value": "tag",
+              "label": "Etiqueta",
+              "image": "/icons/tag.svg"
+            },
+            {
+              "value": "percent",
+              "label": "Desconto",
+              "image": "/icons/percent.svg"
+            },
+            {
+              "value": "award",
+              "label": "Selo",
+              "image": "/icons/award.svg"
+            },
+            {
+              "value": "pin",
+              "label": "Endereço",
+              "image": "/icons/pin.svg"
+            },
+            {
+              "value": "store",
+              "label": "Loja física",
+              "image": "/icons/store.svg"
+            },
+            {
+              "value": "check",
+              "label": "Confirmado",
+              "image": "/icons/check.svg"
+            },
+            {
+              "value": "sparkle",
+              "label": "Novidade",
+              "image": "/icons/sparkle.svg"
+            }
+          ],
+          "display": "images",
+          "default": "check"
+        },
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto"
+        }
+      ],
+      "max": 3,
+      "default": [
+        {
+          "icon": "cloud",
+          "text": "Algodão macio"
+        },
+        {
+          "icon": "return",
+          "text": "Troca fácil"
+        },
+        {
+          "icon": "truck",
+          "text": "Entrega para todo o Brasil"
+        }
+      ],
+      "group": "Conteúdo"
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "help": "Vazio, o botão não aparece.",
+      "default": "Ver a coleção",
+      "group": "Botões"
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "help": "Vazio, leva à primeira categoria da loja.",
+      "group": "Botões"
+    },
+    {
+      "id": "cta2_label",
+      "type": "text",
+      "label": "Texto do segundo botão",
+      "help": "Um botão de contorno, ao lado do primeiro.",
+      "group": "Botões"
+    },
+    {
+      "id": "cta2_link",
+      "type": "url",
+      "label": "Link do segundo botão",
+      "group": "Botões"
+    },
+    {
+      "id": "height",
+      "type": "select",
+      "label": "Altura",
+      "options": [
+        {
+          "value": "auto",
+          "label": "Adaptável"
+        },
+        {
+          "value": "m",
+          "label": "Média"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "display": "buttons",
+      "default": "m",
+      "group": "Layout"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento",
+      "options": [
+        {
+          "value": "left",
+          "label": "Esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Centro"
+        }
+      ],
+      "display": "buttons",
+      "group": "Layout",
+      "default": "left"
+    },
+    {
+      "id": "full_width",
+      "type": "boolean",
+      "label": "De ponta a ponta",
+      "default": false,
+      "group": "Layout"
+    },
+    {
+      "id": "scene",
+      "type": "select",
+      "label": "Céu desenhado",
+      "options": [
+        {
+          "value": "auto",
+          "label": "Conforme as cores"
+        },
+        {
+          "value": "sky",
+          "label": "Dia"
+        },
+        {
+          "value": "sunset",
+          "label": "Fim de tarde"
+        },
+        {
+          "value": "night",
+          "label": "Noite"
+        }
+      ],
+      "display": "buttons",
+      "help": "O desenho que aparece quando o banner não tem imagem. Conforme as cores, ele fica de dia nos estilos claros e de noite nos escuros.",
+      "default": "auto",
+      "group": "Layout"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "sky",
+          "label": "Cor alegre 1"
+        },
+        {
+          "value": "sun",
+          "label": "Cor alegre 2"
+        },
+        {
+          "value": "coral",
+          "label": "Cor alegre 3"
+        },
+        {
+          "value": "leaf",
+          "label": "Cor alegre 4"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "group": "Estilo",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções.",
+      "default": "surface"
+    }
+  ]
+}

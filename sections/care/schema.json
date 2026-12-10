@@ -1,0 +1,252 @@
+{
+  "name": "Composição e cuidados",
+  "icon": "leaf",
+  "pages": [
+    "product",
+    "landing",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Composição e cuidados",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title_mark",
+      "type": "text",
+      "label": "Destaque do título",
+      "help": "Um trecho do título que ganha o sublinhado colorido. Escreva igual ao título.",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "show_composition",
+      "type": "boolean",
+      "label": "Composição do produto",
+      "group": "Conteúdo",
+      "help": "Aparece quando as especificações do produto trazem uma linha como \"Composição: 100% algodão\".",
+      "default": true
+    },
+    {
+      "id": "text",
+      "type": "richtext",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Para a peça durar mais e continuar macia, lave do avesso, com sabão neutro, e evite amaciante em excesso."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Cuidados",
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "wash",
+              "label": "Lavar à mão ou na máquina",
+              "image": "/icons/wash.svg"
+            },
+            {
+              "value": "no-bleach",
+              "label": "Não usar alvejante",
+              "image": "/icons/no-bleach.svg"
+            },
+            {
+              "value": "tumble",
+              "label": "Secadora",
+              "image": "/icons/tumble.svg"
+            },
+            {
+              "value": "line-dry",
+              "label": "Secar à sombra",
+              "image": "/icons/line-dry.svg"
+            },
+            {
+              "value": "iron",
+              "label": "Passar",
+              "image": "/icons/iron.svg"
+            },
+            {
+              "value": "no-dryclean",
+              "label": "Não lavar a seco",
+              "image": "/icons/no-dryclean.svg"
+            },
+            {
+              "value": "cloud",
+              "label": "Macio",
+              "image": "/icons/cloud.svg"
+            },
+            {
+              "value": "heart",
+              "label": "Cuidado",
+              "image": "/icons/heart.svg"
+            },
+            {
+              "value": "sun",
+              "label": "Sol",
+              "image": "/icons/sun.svg"
+            },
+            {
+              "value": "leaf",
+              "label": "Natural",
+              "image": "/icons/leaf.svg"
+            },
+            {
+              "value": "shirt",
+              "label": "Roupa",
+              "image": "/icons/shirt.svg"
+            },
+            {
+              "value": "sparkle",
+              "label": "Brilho",
+              "image": "/icons/sparkle.svg"
+            }
+          ],
+          "display": "images",
+          "default": "wash"
+        },
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto"
+        },
+        {
+          "id": "color",
+          "type": "select",
+          "label": "Cor",
+          "options": [
+            {
+              "value": "sky",
+              "label": "Cor alegre 1"
+            },
+            {
+              "value": "sun",
+              "label": "Cor alegre 2"
+            },
+            {
+              "value": "coral",
+              "label": "Cor alegre 3"
+            },
+            {
+              "value": "leaf",
+              "label": "Cor alegre 4"
+            }
+          ],
+          "default": "sky"
+        }
+      ],
+      "max": 8,
+      "group": "Conteúdo",
+      "default": [
+        {
+          "icon": "wash",
+          "text": "Lave à mão ou na máquina, em água fria",
+          "color": "sky"
+        },
+        {
+          "icon": "no-bleach",
+          "text": "Não use alvejante",
+          "color": "sun"
+        },
+        {
+          "icon": "line-dry",
+          "text": "Seque à sombra",
+          "color": "coral"
+        },
+        {
+          "icon": "iron",
+          "text": "Passe em temperatura baixa",
+          "color": "leaf"
+        }
+      ]
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "sky",
+          "label": "Cor alegre 1"
+        },
+        {
+          "value": "sun",
+          "label": "Cor alegre 2"
+        },
+        {
+          "value": "coral",
+          "label": "Cor alegre 3"
+        },
+        {
+          "value": "leaf",
+          "label": "Cor alegre 4"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "group": "Estilo",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções.",
+      "default": "surface"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "display": "buttons",
+      "group": "Estilo",
+      "default": "m"
+    }
+  ]
+}

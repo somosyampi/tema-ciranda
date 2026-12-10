@@ -1,0 +1,179 @@
+{
+  "name": "Banners promocionais",
+  "icon": "banner",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "banners",
+      "type": "banners",
+      "label": "Banners",
+      "max": 3,
+      "group": "Conteúdo"
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "grid",
+          "label": "Grade"
+        },
+        {
+          "value": "mosaic",
+          "label": "Mosaico"
+        }
+      ],
+      "display": "buttons",
+      "help": "O mosaico vale para três banners: um grande e dois menores.",
+      "default": "grid",
+      "group": "Layout"
+    },
+    {
+      "id": "flip",
+      "type": "boolean",
+      "label": "Banner grande à direita",
+      "visible_if": {
+        "layout": "mosaic"
+      },
+      "default": false,
+      "group": "Layout"
+    },
+    {
+      "id": "frame",
+      "type": "select",
+      "label": "Moldura",
+      "options": [
+        {
+          "value": "rounded",
+          "label": "Cantos redondos"
+        },
+        {
+          "value": "sticker",
+          "label": "Adesivo com contorno"
+        }
+      ],
+      "display": "buttons",
+      "default": "rounded",
+      "group": "Layout"
+    },
+    {
+      "id": "mobile",
+      "type": "select",
+      "label": "No celular",
+      "options": [
+        {
+          "value": "stack",
+          "label": "Um embaixo do outro"
+        },
+        {
+          "value": "rail",
+          "label": "Carrossel"
+        }
+      ],
+      "display": "buttons",
+      "default": "stack",
+      "group": "Layout"
+    },
+    {
+      "id": "full_width",
+      "type": "boolean",
+      "label": "De ponta a ponta",
+      "default": false,
+      "group": "Layout"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "sky",
+          "label": "Cor alegre 1"
+        },
+        {
+          "value": "sun",
+          "label": "Cor alegre 2"
+        },
+        {
+          "value": "coral",
+          "label": "Cor alegre 3"
+        },
+        {
+          "value": "leaf",
+          "label": "Cor alegre 4"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "group": "Estilo",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções.",
+      "default": "bg"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "display": "buttons",
+      "group": "Estilo",
+      "default": "m"
+    }
+  ]
+}

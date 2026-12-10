@@ -1,0 +1,200 @@
+{
+  "name": "Cabeçalho",
+  "icon": "header",
+  "pages": [],
+  "groups": [
+    "header"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "tabs_title",
+      "type": "text",
+      "label": "Nome das abas",
+      "help": "Para quem usa leitor de tela e no título do menu do celular.",
+      "default": "Compre por idade",
+      "group": "Abas de idade"
+    },
+    {
+      "id": "tabs",
+      "type": "list",
+      "label": "Abas",
+      "fields": [
+        {
+          "id": "label",
+          "type": "text",
+          "label": "Texto"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        },
+        {
+          "id": "color",
+          "type": "select",
+          "label": "Cor",
+          "options": [
+            {
+              "value": "sky",
+              "label": "Cor alegre 1"
+            },
+            {
+              "value": "sun",
+              "label": "Cor alegre 2"
+            },
+            {
+              "value": "coral",
+              "label": "Cor alegre 3"
+            },
+            {
+              "value": "leaf",
+              "label": "Cor alegre 4"
+            }
+          ],
+          "default": "sky"
+        },
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Desenho",
+          "options": [
+            {
+              "value": "cloud",
+              "label": "Nuvem",
+              "image": "/editor/desenho-cloud.svg"
+            },
+            {
+              "value": "sun",
+              "label": "Sol",
+              "image": "/editor/desenho-sun.svg"
+            },
+            {
+              "value": "star",
+              "label": "Estrela",
+              "image": "/editor/desenho-star.svg"
+            },
+            {
+              "value": "spark",
+              "label": "Brilho",
+              "image": "/editor/desenho-spark.svg"
+            },
+            {
+              "value": "moon",
+              "label": "Lua",
+              "image": "/editor/desenho-moon.svg"
+            },
+            {
+              "value": "heart",
+              "label": "Coração",
+              "image": "/editor/desenho-heart.svg"
+            },
+            {
+              "value": "balloon",
+              "label": "Balão",
+              "image": "/editor/desenho-balloon.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Presente",
+              "image": "/editor/desenho-gift.svg"
+            },
+            {
+              "value": "none",
+              "label": "Sem desenho",
+              "image": "/editor/desenho-none.svg"
+            }
+          ],
+          "display": "images",
+          "default": "cloud"
+        }
+      ],
+      "max": 6,
+      "help": "Aparecem embaixo do logo no estilo \"Logo e abas de idade\" e no topo do menu do celular, em todos os estilos.",
+      "default": [
+        {
+          "label": "0 a 2 anos",
+          "link": "/busca?q=bebe",
+          "color": "sky",
+          "icon": "cloud"
+        },
+        {
+          "label": "3 a 6 anos",
+          "link": "/busca?q=infantil",
+          "color": "sun",
+          "icon": "sun"
+        },
+        {
+          "label": "7 a 12 anos",
+          "link": "/busca?q=juvenil",
+          "color": "coral",
+          "icon": "star"
+        }
+      ],
+      "group": "Abas de idade"
+    },
+    {
+      "id": "promotions",
+      "type": "boolean",
+      "label": "Promoções da loja no menu",
+      "default": true,
+      "group": "Menu"
+    },
+    {
+      "id": "pages",
+      "type": "boolean",
+      "label": "Páginas de atendimento no menu do celular",
+      "default": true,
+      "group": "Menu"
+    },
+    {
+      "id": "divider",
+      "type": "boolean",
+      "label": "Linha embaixo do cabeçalho",
+      "default": true,
+      "group": "Menu"
+    },
+    {
+      "id": "search_hint",
+      "type": "text",
+      "label": "Texto do campo de busca",
+      "default": "O que você procura?",
+      "group": "Busca"
+    },
+    {
+      "id": "search_placeholder",
+      "type": "text",
+      "label": "Texto dentro da busca aberta",
+      "default": "Busque por body, pijama, tênis...",
+      "group": "Busca"
+    },
+    {
+      "id": "search_complete",
+      "type": "boolean",
+      "label": "Completar o que o cliente digita",
+      "default": true,
+      "group": "Busca"
+    },
+    {
+      "id": "search_popular",
+      "type": "boolean",
+      "label": "Mostrar os termos mais buscados",
+      "default": true,
+      "group": "Busca"
+    },
+    {
+      "id": "search_title",
+      "type": "text",
+      "label": "Título dos termos sugeridos",
+      "default": "Mais procurados",
+      "group": "Busca"
+    },
+    {
+      "id": "search_terms",
+      "type": "textarea",
+      "label": "Termos sugeridos",
+      "help": "Um por linha. Aparecem antes dos mais buscados da loja.",
+      "group": "Busca"
+    }
+  ]
+}

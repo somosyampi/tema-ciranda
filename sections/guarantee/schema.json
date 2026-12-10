@@ -1,0 +1,213 @@
+{
+  "name": "Garantia de troca",
+  "icon": "badge-check",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "number",
+      "type": "text",
+      "label": "Número do selo",
+      "default": "7",
+      "group": "Selo"
+    },
+    {
+      "id": "unit",
+      "type": "text",
+      "label": "Embaixo do número",
+      "default": "dias",
+      "group": "Selo"
+    },
+    {
+      "id": "ring",
+      "type": "text",
+      "label": "Texto em volta",
+      "default": "para trocar ou devolver",
+      "group": "Selo"
+    },
+    {
+      "id": "color",
+      "type": "select",
+      "label": "Cor do selo",
+      "options": [
+        {
+          "value": "sky",
+          "label": "Cor alegre 1"
+        },
+        {
+          "value": "sun",
+          "label": "Cor alegre 2"
+        },
+        {
+          "value": "coral",
+          "label": "Cor alegre 3"
+        },
+        {
+          "value": "leaf",
+          "label": "Cor alegre 4"
+        }
+      ],
+      "default": "sun",
+      "group": "Selo"
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Selo",
+      "default": "Compre sem medo",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Não serviu? Trocar é simples",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title_mark",
+      "type": "text",
+      "label": "Destaque do título",
+      "help": "Um trecho do título que ganha o sublinhado colorido.",
+      "default": "simples",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "text",
+      "type": "richtext",
+      "label": "Texto",
+      "default": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Você tem 7 dias depois de receber o pedido para desistir da compra, como garante o Código de Defesa do Consumidor. Para trocar de tamanho, é só chamar a gente."
+            }
+          ]
+        }
+      ],
+      "group": "Conteúdo"
+    },
+    {
+      "id": "bullets",
+      "type": "list",
+      "label": "Itens",
+      "fields": [
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto"
+        }
+      ],
+      "max": 5,
+      "default": [
+        {
+          "text": "Troca de tamanho simples"
+        },
+        {
+          "text": "Etiqueta e embalagem podem ser abertas"
+        },
+        {
+          "text": "Atendimento por gente de verdade"
+        }
+      ],
+      "group": "Conteúdo"
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "help": "Vazio, o botão não aparece.",
+      "default": "Escolher o meu",
+      "group": "Botões"
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "help": "Vazio, leva ao bloco de compra no produto e na landing page.",
+      "group": "Botões"
+    },
+    {
+      "id": "flip",
+      "type": "boolean",
+      "label": "Selo à direita",
+      "group": "Layout",
+      "default": false
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "sky",
+          "label": "Cor alegre 1"
+        },
+        {
+          "value": "sun",
+          "label": "Cor alegre 2"
+        },
+        {
+          "value": "coral",
+          "label": "Cor alegre 3"
+        },
+        {
+          "value": "leaf",
+          "label": "Cor alegre 4"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "group": "Estilo",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções.",
+      "default": "surface"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "display": "buttons",
+      "group": "Estilo",
+      "default": "m"
+    }
+  ]
+}

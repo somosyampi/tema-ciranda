@@ -1,0 +1,229 @@
+{
+  "name": "Perguntas frequentes",
+  "icon": "comment",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "default": "Perguntas frequentes",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Ficou alguma dúvida?",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title_mark",
+      "type": "text",
+      "label": "Destaque do título",
+      "help": "Um trecho do título que ganha o sublinhado colorido. Escreva igual ao título.",
+      "default": "dúvida",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "default": "Reunimos o que as famílias mais perguntam. Se a sua não estiver aqui, chame a gente.",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Perguntas",
+      "fields": [
+        {
+          "id": "question",
+          "type": "text",
+          "label": "Pergunta"
+        },
+        {
+          "id": "answer",
+          "type": "richtext",
+          "label": "Resposta"
+        }
+      ],
+      "max": 20,
+      "group": "Conteúdo",
+      "default": [
+        {
+          "question": "Como escolho o tamanho certo?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Compare a idade e a altura da criança com a tabela de medidas de cada produto. Na dúvida entre dois tamanhos, escolha o maior."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "Posso trocar se não servir?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Pode. As condições e o passo a passo estão na nossa página de trocas e devoluções."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "Qual é o prazo de entrega?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "O prazo e o frete aparecem no checkout, a partir do seu CEP, antes de você pagar."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "As peças podem ir para presente?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Podem. Conte para a gente no campo de observações do pedido."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "link_label",
+      "type": "text",
+      "label": "Texto do link de contato",
+      "group": "Conteúdo",
+      "help": "Vazio, o link não aparece."
+    },
+    {
+      "id": "link",
+      "type": "url",
+      "label": "Link de contato",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "split",
+          "label": "Título ao lado"
+        },
+        {
+          "value": "stacked",
+          "label": "Título em cima"
+        }
+      ],
+      "display": "buttons",
+      "default": "split",
+      "group": "Layout"
+    },
+    {
+      "id": "single",
+      "type": "boolean",
+      "label": "Uma resposta aberta por vez",
+      "default": true,
+      "group": "Layout"
+    },
+    {
+      "id": "first_open",
+      "type": "boolean",
+      "label": "Primeira pergunta aberta",
+      "default": false,
+      "group": "Layout"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "sky",
+          "label": "Cor alegre 1"
+        },
+        {
+          "value": "sun",
+          "label": "Cor alegre 2"
+        },
+        {
+          "value": "coral",
+          "label": "Cor alegre 3"
+        },
+        {
+          "value": "leaf",
+          "label": "Cor alegre 4"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "group": "Estilo",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções.",
+      "default": "bg"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "display": "buttons",
+      "group": "Estilo",
+      "default": "m"
+    }
+  ]
+}

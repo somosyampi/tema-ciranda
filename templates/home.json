@@ -1,0 +1,52 @@
+{
+  "sections": [
+    {
+      "id": "banner",
+      "type": "hero"
+    },
+    {
+      "id": "idades",
+      "type": "ages"
+    },
+    {
+      "id": "queridinhos",
+      "type": "shelf"
+    },
+    {
+      "id": "tamanhos",
+      "type": "sizes"
+    },
+    {
+      "id": "kits",
+      "type": "kits"
+    },
+    {
+      "id": "confianca",
+      "type": "benefits"
+    },
+    {
+      "id": "datas",
+      "type": "seasonal"
+    },
+    {
+      "id": "categorias",
+      "type": "categories"
+    },
+    {
+      "id": "depoimentos",
+      "type": "testimonials"
+    },
+    {
+      "id": "garantia",
+      "type": "guarantee"
+    },
+    {
+      "id": "duvidas",
+      "type": "faq"
+    },
+    {
+      "id": "clube",
+      "type": "newsletter"
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "name": "Qual tamanho escolher?",
+  "icon": "list-numbers",
+  "pages": [
+    "product",
+    "landing",
+    "page"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Qual tamanho escolher?",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title_mark",
+      "type": "text",
+      "label": "Destaque do título",
+      "help": "Um trecho do título que ganha o sublinhado colorido. Escreva igual ao título.",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "default": "Compare a idade e a altura da criança com a tabela. As medidas são uma referência.",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "tip",
+      "type": "text",
+      "label": "Dica",
+      "group": "Conteúdo",
+      "default": "Entre dois tamanhos, prefira o maior: a peça dura mais."
+    },
+    {
+      "id": "col_size",
+      "type": "text",
+      "label": "Coluna 1",
+      "default": "Tamanho",
+      "group": "Colunas"
+    },
+    {
+      "id": "col_age",
+      "type": "text",
+      "label": "Coluna 2",
+      "default": "Idade",
+      "group": "Colunas"
+    },
+    {
+      "id": "col_height",
+      "type": "text",
+      "label": "Coluna 3",
+      "default": "Altura",
+      "group": "Colunas"
+    },
+    {
+      "id": "col_weight",
+      "type": "text",
+      "label": "Coluna 4",
+      "default": "Peso",
+      "group": "Colunas"
+    },
+    {
+      "id": "rows",
+      "type": "list",
+      "label": "Linhas da tabela",
+      "fields": [
+        {
+          "id": "size",
+          "type": "text",
+          "label": "Tamanho"
+        },
+        {
+          "id": "age",
+          "type": "text",
+          "label": "Idade"
+        },
+        {
+          "id": "height",
+          "type": "text",
+          "label": "Altura"
+        },
+        {
+          "id": "weight",
+          "type": "text",
+          "label": "Peso"
+        }
+      ],
+      "max": 24,
+      "group": "Tabela",
+      "help": "Use as medidas da sua marca. Uma coluna vazia em todas as linhas some da tabela.",
+      "default": [
+        {
+          "size": "RN",
+          "age": "Até 1 mês",
+          "height": "Até 52 cm",
+          "weight": "Até 3,5 kg"
+        },
+        {
+          "size": "P",
+          "age": "1 a 3 meses",
+          "height": "52 a 60 cm",
+          "weight": "3,5 a 6 kg"
+        },
+        {
+          "size": "M",
+          "age": "3 a 6 meses",
+          "height": "60 a 67 cm",
+          "weight": "6 a 8 kg"
+        },
+        {
+          "size": "G",
+          "age": "6 a 9 meses",
+          "height": "67 a 72 cm",
+          "weight": "8 a 9,5 kg"
+        },
+        {
+          "size": "GG",
+          "age": "9 a 12 meses",
+          "height": "72 a 78 cm",
+          "weight": "9,5 a 11 kg"
+        },
+        {
+          "size": "1",
+          "age": "1 ano",
+          "height": "78 a 86 cm",
+          "weight": "11 a 12,5 kg"
+        },
+        {
+          "size": "2",
+          "age": "2 anos",
+          "height": "86 a 94 cm",
+          "weight": "12,5 a 14 kg"
+        },
+        {
+          "size": "3",
+          "age": "3 anos",
+          "height": "94 a 100 cm",
+          "weight": "14 a 16 kg"
+        },
+        {
+          "size": "4",
+          "age": "4 anos",
+          "height": "100 a 106 cm",
+          "weight": "16 a 18 kg"
+        },
+        {
+          "size": "6",
+          "age": "6 anos",
+          "height": "106 a 118 cm",
+          "weight": "18 a 22 kg"
+        },
+        {
+          "size": "8",
+          "age": "8 anos",
+          "height": "118 a 130 cm",
+          "weight": "22 a 27 kg"
+        },
+        {
+          "size": "10",
+          "age": "10 anos",
+          "height": "130 a 142 cm",
+          "weight": "27 a 33 kg"
+        },
+        {
+          "size": "12",
+          "age": "12 anos",
+          "height": "142 a 152 cm",
+          "weight": "33 a 40 kg"
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "side",
+          "label": "Texto ao lado"
+        },
+        {
+          "value": "stack",
+          "label": "Texto em cima"
+        }
+      ],
+      "display": "buttons",
+      "group": "Layout",
+      "default": "side"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "sky",
+          "label": "Cor alegre 1"
+        },
+        {
+          "value": "sun",
+          "label": "Cor alegre 2"
+        },
+        {
+          "value": "coral",
+          "label": "Cor alegre 3"
+        },
+        {
+          "value": "leaf",
+          "label": "Cor alegre 4"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "group": "Estilo",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções.",
+      "default": "bg"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "display": "buttons",
+      "group": "Estilo",
+      "default": "m"
+    }
+  ]
+}

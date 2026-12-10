@@ -1,0 +1,221 @@
+{
+  "name": "Barra de aviso",
+  "icon": "megaphone",
+  "pages": [],
+  "groups": [
+    "header"
+  ],
+  "settings": [
+    {
+      "id": "messages",
+      "type": "list",
+      "label": "Avisos",
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "truck",
+              "label": "Entrega",
+              "image": "/icons/truck.svg"
+            },
+            {
+              "value": "package",
+              "label": "Pacote",
+              "image": "/icons/package.svg"
+            },
+            {
+              "value": "return",
+              "label": "Troca",
+              "image": "/icons/return.svg"
+            },
+            {
+              "value": "card",
+              "label": "Cartão",
+              "image": "/icons/card.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pix",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "barcode",
+              "label": "Boleto",
+              "image": "/icons/barcode.svg"
+            },
+            {
+              "value": "lock",
+              "label": "Compra segura",
+              "image": "/icons/lock.svg"
+            },
+            {
+              "value": "shield",
+              "label": "Garantia",
+              "image": "/icons/shield.svg"
+            },
+            {
+              "value": "chat",
+              "label": "Atendimento",
+              "image": "/icons/chat.svg"
+            },
+            {
+              "value": "phone",
+              "label": "Telefone",
+              "image": "/icons/phone.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Presente",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Prazo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "star",
+              "label": "Estrela",
+              "image": "/icons/star.svg"
+            },
+            {
+              "value": "heart",
+              "label": "Coração",
+              "image": "/icons/heart.svg"
+            },
+            {
+              "value": "leaf",
+              "label": "Natural",
+              "image": "/icons/leaf.svg"
+            },
+            {
+              "value": "cloud",
+              "label": "Macio",
+              "image": "/icons/cloud.svg"
+            },
+            {
+              "value": "sun",
+              "label": "Sol",
+              "image": "/icons/sun.svg"
+            },
+            {
+              "value": "moon",
+              "label": "Hora de dormir",
+              "image": "/icons/moon.svg"
+            },
+            {
+              "value": "balloon",
+              "label": "Festa",
+              "image": "/icons/balloon.svg"
+            },
+            {
+              "value": "shirt",
+              "label": "Roupa",
+              "image": "/icons/shirt.svg"
+            },
+            {
+              "value": "ruler",
+              "label": "Medidas",
+              "image": "/icons/ruler.svg"
+            },
+            {
+              "value": "hanger",
+              "label": "Cabide",
+              "image": "/icons/hanger.svg"
+            },
+            {
+              "value": "pencil",
+              "label": "Escola",
+              "image": "/icons/pencil.svg"
+            },
+            {
+              "value": "tag",
+              "label": "Etiqueta",
+              "image": "/icons/tag.svg"
+            },
+            {
+              "value": "percent",
+              "label": "Desconto",
+              "image": "/icons/percent.svg"
+            },
+            {
+              "value": "award",
+              "label": "Selo",
+              "image": "/icons/award.svg"
+            },
+            {
+              "value": "pin",
+              "label": "Endereço",
+              "image": "/icons/pin.svg"
+            },
+            {
+              "value": "store",
+              "label": "Loja física",
+              "image": "/icons/store.svg"
+            },
+            {
+              "value": "check",
+              "label": "Confirmado",
+              "image": "/icons/check.svg"
+            },
+            {
+              "value": "sparkle",
+              "label": "Novidade",
+              "image": "/icons/sparkle.svg"
+            }
+          ],
+          "display": "images",
+          "default": "truck"
+        },
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ],
+      "max": 3,
+      "help": "No celular, os avisos se revezam. Sem avisos, a barra mostra o desconto no Pix e as parcelas da loja.",
+      "default": [
+        {
+          "icon": "truck",
+          "text": "Frete e prazo calculados pelo CEP"
+        },
+        {
+          "icon": "return",
+          "text": "Primeira troca facilitada"
+        },
+        {
+          "icon": "pix",
+          "text": "Pague com Pix ou cartão"
+        }
+      ]
+    },
+    {
+      "id": "only_home",
+      "type": "boolean",
+      "label": "Só na página inicial",
+      "default": false
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo própria",
+      "group": "Estilo",
+      "help": "Vazia, vale a cor da barra de aviso do tema."
+    },
+    {
+      "id": "color",
+      "type": "color",
+      "label": "Cor do texto própria",
+      "group": "Estilo"
+    }
+  ]
+}

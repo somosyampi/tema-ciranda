@@ -1,0 +1,1492 @@
+[
+  {
+    "id": "color_background",
+    "type": "color",
+    "label": "Fundo",
+    "css": "--c-bg",
+    "default": "#FFF9F1",
+    "group": "Cores"
+  },
+  {
+    "id": "color_surface",
+    "type": "color",
+    "label": "Superfície",
+    "css": "--c-surface",
+    "default": "#FFF0DE",
+    "group": "Cores"
+  },
+  {
+    "id": "color_text",
+    "type": "color",
+    "label": "Texto",
+    "css": "--c-text",
+    "default": "#283152",
+    "group": "Cores"
+  },
+  {
+    "id": "color_muted",
+    "type": "color",
+    "label": "Texto secundário",
+    "css": "--c-muted",
+    "default": "#5E6684",
+    "group": "Cores"
+  },
+  {
+    "id": "color_border",
+    "type": "color",
+    "label": "Bordas e divisórias",
+    "css": "--c-border",
+    "default": "#F0E2CF",
+    "group": "Cores"
+  },
+  {
+    "id": "color_accent",
+    "type": "color",
+    "label": "Acento",
+    "css": "--c-accent",
+    "help": "Links, foco e o esquema de cores \"Acento\".",
+    "default": "#3C66B1",
+    "group": "Cores"
+  },
+  {
+    "id": "color_on_accent",
+    "type": "color",
+    "label": "Texto sobre o acento",
+    "css": "--c-on-accent",
+    "default": "#FFFFFF",
+    "group": "Cores"
+  },
+  {
+    "id": "color_sale",
+    "type": "color",
+    "label": "Selo de desconto (estrela)",
+    "css": "--c-sale",
+    "default": "#FFCF4D",
+    "group": "Cores"
+  },
+  {
+    "id": "color_sale_text",
+    "type": "color",
+    "label": "Texto do selo de desconto",
+    "css": "--c-sale-text",
+    "default": "#283152",
+    "group": "Cores"
+  },
+  {
+    "id": "color_save",
+    "type": "color",
+    "label": "Economia e cashback",
+    "css": "--c-save",
+    "default": "#23805A",
+    "group": "Cores"
+  },
+  {
+    "id": "color_scheme",
+    "type": "select",
+    "label": "Controles do navegador",
+    "options": [
+      {
+        "value": "light",
+        "label": "Claros"
+      },
+      {
+        "value": "dark",
+        "label": "Escuros"
+      }
+    ],
+    "display": "buttons",
+    "css": "--color-scheme",
+    "help": "Escuros quando o fundo do tema é escuro.",
+    "default": "light",
+    "group": "Cores"
+  },
+  {
+    "id": "color_sky",
+    "type": "color",
+    "label": "Cor alegre 1",
+    "css": "--c-sky",
+    "help": "As abas de idade, os círculos, os cartões e os desenhos alternam estas quatro cores.",
+    "default": "#9FD8F2",
+    "group": "Cores alegres"
+  },
+  {
+    "id": "color_sun",
+    "type": "color",
+    "label": "Cor alegre 2",
+    "css": "--c-sun",
+    "default": "#FFD66B",
+    "group": "Cores alegres"
+  },
+  {
+    "id": "color_coral",
+    "type": "color",
+    "label": "Cor alegre 3",
+    "css": "--c-coral",
+    "default": "#FF9E8A",
+    "group": "Cores alegres"
+  },
+  {
+    "id": "color_leaf",
+    "type": "color",
+    "label": "Cor alegre 4",
+    "css": "--c-leaf",
+    "default": "#A8E0C2",
+    "group": "Cores alegres"
+  },
+  {
+    "id": "color_on_play",
+    "type": "color",
+    "label": "Texto sobre as cores alegres",
+    "css": "--c-on-play",
+    "default": "#283152",
+    "group": "Cores alegres"
+  },
+  {
+    "id": "button_background",
+    "type": "color",
+    "label": "Fundo do botão principal",
+    "css": "--c-button",
+    "default": "#FF8A73",
+    "group": "Botões"
+  },
+  {
+    "id": "button_text",
+    "type": "color",
+    "label": "Texto do botão principal",
+    "css": "--c-button-text",
+    "default": "#2A1F33",
+    "group": "Botões"
+  },
+  {
+    "id": "button_secondary",
+    "type": "color",
+    "label": "Botão secundário",
+    "css": "--c-button-2",
+    "default": "#283152",
+    "group": "Botões"
+  },
+  {
+    "id": "button_shape",
+    "type": "select",
+    "label": "Formato",
+    "options": [
+      {
+        "value": "999px",
+        "label": "Pílula"
+      },
+      {
+        "value": "18px",
+        "label": "Arredondado"
+      },
+      {
+        "value": "10px",
+        "label": "Suave"
+      }
+    ],
+    "display": "buttons",
+    "css": "--button-radius",
+    "default": "999px",
+    "group": "Botões"
+  },
+  {
+    "id": "button_depth",
+    "type": "select",
+    "label": "Relevo",
+    "options": [
+      {
+        "value": "0px",
+        "label": "Liso"
+      },
+      {
+        "value": "3px",
+        "label": "Leve"
+      },
+      {
+        "value": "5px",
+        "label": "De brinquedo"
+      }
+    ],
+    "display": "buttons",
+    "css": "--button-depth",
+    "help": "A sombra firme embaixo do botão, que afunda ao clicar.",
+    "default": "3px",
+    "group": "Botões"
+  },
+  {
+    "id": "button_case",
+    "type": "select",
+    "label": "Letras",
+    "options": [
+      {
+        "value": "none",
+        "label": "Normais"
+      },
+      {
+        "value": "uppercase",
+        "label": "Maiúsculas"
+      }
+    ],
+    "display": "buttons",
+    "css": "--button-case",
+    "default": "none",
+    "group": "Botões"
+  },
+  {
+    "id": "header_background",
+    "type": "color",
+    "label": "Fundo do cabeçalho",
+    "css": "--c-header",
+    "default": "#FFFFFF",
+    "group": "Cabeçalho, rodapé e aviso"
+  },
+  {
+    "id": "header_text",
+    "type": "color",
+    "label": "Texto do cabeçalho",
+    "css": "--c-header-text",
+    "default": "#283152",
+    "group": "Cabeçalho, rodapé e aviso"
+  },
+  {
+    "id": "footer_background",
+    "type": "color",
+    "label": "Fundo do rodapé",
+    "css": "--c-footer",
+    "default": "#DDF1FB",
+    "group": "Cabeçalho, rodapé e aviso"
+  },
+  {
+    "id": "footer_text",
+    "type": "color",
+    "label": "Texto do rodapé",
+    "css": "--c-footer-text",
+    "default": "#283152",
+    "group": "Cabeçalho, rodapé e aviso"
+  },
+  {
+    "id": "announcement_background",
+    "type": "color",
+    "label": "Fundo da barra de aviso",
+    "css": "--c-notice",
+    "default": "#283152",
+    "group": "Cabeçalho, rodapé e aviso"
+  },
+  {
+    "id": "announcement_text",
+    "type": "color",
+    "label": "Texto da barra de aviso",
+    "css": "--c-notice-text",
+    "default": "#FFF9F1",
+    "group": "Cabeçalho, rodapé e aviso"
+  },
+  {
+    "id": "font_heading",
+    "type": "select",
+    "label": "Fonte dos títulos",
+    "options": [
+      {
+        "value": "\"Fredoka\",\"Fredoka Fallback\"",
+        "label": "Fredoka (redonda)"
+      },
+      {
+        "value": "\"Baloo 2\",\"Baloo 2 Fallback\"",
+        "label": "Baloo 2 (gordinha)"
+      },
+      {
+        "value": "\"Mulish\",\"Mulish Fallback\"",
+        "label": "Mulish (leve)"
+      },
+      {
+        "value": "system-ui,-apple-system,\"Segoe UI\",Roboto",
+        "label": "Fonte do sistema"
+      }
+    ],
+    "css": "--font-heading",
+    "default": "\"Fredoka\",\"Fredoka Fallback\"",
+    "group": "Tipografia"
+  },
+  {
+    "id": "font_body",
+    "type": "select",
+    "label": "Fonte do texto",
+    "options": [
+      {
+        "value": "\"Mulish\",\"Mulish Fallback\"",
+        "label": "Mulish"
+      },
+      {
+        "value": "\"Fredoka\",\"Fredoka Fallback\"",
+        "label": "Fredoka"
+      },
+      {
+        "value": "\"Baloo 2\",\"Baloo 2 Fallback\"",
+        "label": "Baloo 2"
+      },
+      {
+        "value": "system-ui,-apple-system,\"Segoe UI\",Roboto",
+        "label": "Fonte do sistema"
+      }
+    ],
+    "css": "--font-body",
+    "default": "\"Mulish\",\"Mulish Fallback\"",
+    "group": "Tipografia"
+  },
+  {
+    "id": "heading_scale",
+    "type": "number",
+    "label": "Tamanho dos títulos (%)",
+    "min": 80,
+    "max": 130,
+    "step": 5,
+    "css": "--heading-scale",
+    "default": 100,
+    "group": "Tipografia"
+  },
+  {
+    "id": "heading_weight",
+    "type": "select",
+    "label": "Peso dos títulos",
+    "options": [
+      {
+        "value": 400,
+        "label": "Regular"
+      },
+      {
+        "value": 500,
+        "label": "Médio"
+      },
+      {
+        "value": 600,
+        "label": "Seminegrito"
+      },
+      {
+        "value": 700,
+        "label": "Negrito"
+      }
+    ],
+    "css": "--heading-weight",
+    "default": 600,
+    "group": "Tipografia"
+  },
+  {
+    "id": "heading_tracking",
+    "type": "number",
+    "label": "Espaço entre letras dos títulos",
+    "min": -4,
+    "max": 4,
+    "step": 1,
+    "css": "--heading-tracking",
+    "help": "Em centésimos do tamanho da letra.",
+    "default": -1,
+    "group": "Tipografia"
+  },
+  {
+    "id": "heading_case",
+    "type": "select",
+    "label": "Letras dos títulos",
+    "options": [
+      {
+        "value": "none",
+        "label": "Normais"
+      },
+      {
+        "value": "uppercase",
+        "label": "Maiúsculas"
+      }
+    ],
+    "display": "buttons",
+    "css": "--heading-case",
+    "default": "none",
+    "group": "Tipografia"
+  },
+  {
+    "id": "body_size",
+    "type": "number",
+    "label": "Tamanho do texto (px)",
+    "min": 14,
+    "max": 19,
+    "step": 1,
+    "css": "--body-size",
+    "default": 16,
+    "group": "Tipografia"
+  },
+  {
+    "id": "body_weight",
+    "type": "select",
+    "label": "Peso do texto",
+    "options": [
+      {
+        "value": 400,
+        "label": "Regular"
+      },
+      {
+        "value": 500,
+        "label": "Médio"
+      },
+      {
+        "value": 600,
+        "label": "Seminegrito"
+      }
+    ],
+    "display": "buttons",
+    "css": "--body-weight",
+    "default": 500,
+    "group": "Tipografia"
+  },
+  {
+    "id": "body_leading",
+    "type": "number",
+    "label": "Altura da linha do texto (%)",
+    "min": 130,
+    "max": 190,
+    "step": 5,
+    "css": "--body-leading",
+    "default": 160,
+    "group": "Tipografia"
+  },
+  {
+    "id": "label_case",
+    "type": "select",
+    "label": "Sobretítulos e rótulos",
+    "options": [
+      {
+        "value": "none",
+        "label": "Normais"
+      },
+      {
+        "value": "uppercase",
+        "label": "Maiúsculas"
+      }
+    ],
+    "display": "buttons",
+    "css": "--label-case",
+    "default": "none",
+    "group": "Tipografia"
+  },
+  {
+    "id": "page_layout",
+    "type": "select",
+    "label": "Largura da página",
+    "options": [
+      {
+        "value": "contained",
+        "label": "Contida"
+      },
+      {
+        "value": "full",
+        "label": "Tela cheia"
+      }
+    ],
+    "display": "buttons",
+    "help": "Na tela cheia, banners e vitrines vão até a borda.",
+    "default": "contained",
+    "group": "Layout"
+  },
+  {
+    "id": "page_width",
+    "type": "number",
+    "label": "Largura máxima do conteúdo (px)",
+    "min": 1080,
+    "max": 1600,
+    "step": 20,
+    "css": "--page-width",
+    "default": 1320,
+    "group": "Layout"
+  },
+  {
+    "id": "spacing",
+    "type": "select",
+    "label": "Espaço entre as seções",
+    "options": [
+      {
+        "value": "0.7",
+        "label": "Compacto"
+      },
+      {
+        "value": "1",
+        "label": "Confortável"
+      },
+      {
+        "value": "1.35",
+        "label": "Amplo"
+      }
+    ],
+    "display": "buttons",
+    "css": "--space",
+    "default": "1",
+    "group": "Layout"
+  },
+  {
+    "id": "radius",
+    "type": "number",
+    "label": "Cantos (px)",
+    "min": 0,
+    "max": 40,
+    "step": 2,
+    "css": "--radius",
+    "default": 24,
+    "group": "Layout"
+  },
+  {
+    "id": "edges",
+    "type": "select",
+    "label": "Borda das faixas coloridas",
+    "options": [
+      {
+        "value": "cloud",
+        "label": "Nuvem"
+      },
+      {
+        "value": "wave",
+        "label": "Onda"
+      },
+      {
+        "value": "straight",
+        "label": "Reta"
+      }
+    ],
+    "display": "buttons",
+    "help": "O recorte em cima e embaixo das seções com fundo colorido e do rodapé.",
+    "default": "cloud",
+    "group": "Layout"
+  },
+  {
+    "id": "doodles",
+    "type": "select",
+    "label": "Desenhos (nuvens, sol e estrelas)",
+    "options": [
+      {
+        "value": "block",
+        "label": "Mostrar"
+      },
+      {
+        "value": "none",
+        "label": "Esconder"
+      }
+    ],
+    "display": "buttons",
+    "css": "--doodles",
+    "default": "block",
+    "group": "Layout"
+  },
+  {
+    "id": "motion",
+    "type": "select",
+    "label": "Animações ao rolar a página",
+    "options": [
+      {
+        "value": "view()",
+        "label": "Ligadas"
+      },
+      {
+        "value": "none",
+        "label": "Desligadas"
+      }
+    ],
+    "display": "buttons",
+    "css": "--motion",
+    "help": "Os blocos sobem ao aparecer. Quem pede menos movimento no aparelho não vê as animações.",
+    "default": "view()",
+    "group": "Layout"
+  },
+  {
+    "id": "header_style",
+    "type": "select",
+    "label": "Estilo",
+    "options": [
+      {
+        "value": "ages",
+        "label": "Logo e abas de idade",
+        "image": "/editor/cabecalho-idades.svg"
+      },
+      {
+        "value": "cloud",
+        "label": "Logo na nuvem",
+        "image": "/editor/cabecalho-nuvem.svg"
+      },
+      {
+        "value": "compact",
+        "label": "Compacto, com gaveta",
+        "image": "/editor/cabecalho-compacto.svg"
+      }
+    ],
+    "display": "images",
+    "help": "As abas de idade e os links delas ficam na seção do cabeçalho.",
+    "default": "ages",
+    "group": "Cabeçalho e menu"
+  },
+  {
+    "id": "header_sticky",
+    "type": "boolean",
+    "label": "Fixar no topo ao rolar",
+    "default": true,
+    "group": "Cabeçalho e menu"
+  },
+  {
+    "id": "header_transparent",
+    "type": "boolean",
+    "label": "Transparente sobre o banner principal",
+    "help": "Com o banner \"Texto num balão\" de ponta a ponta no topo da página.",
+    "default": false,
+    "group": "Cabeçalho e menu"
+  },
+  {
+    "id": "mobile_menu",
+    "type": "select",
+    "label": "Menu no celular",
+    "options": [
+      {
+        "value": "drawer",
+        "label": "Gaveta"
+      },
+      {
+        "value": "fullscreen",
+        "label": "Tela cheia"
+      }
+    ],
+    "display": "buttons",
+    "default": "drawer",
+    "group": "Cabeçalho e menu"
+  },
+  {
+    "id": "hero_style",
+    "type": "select",
+    "label": "Estilo",
+    "options": [
+      {
+        "value": "arch",
+        "label": "Texto e arte em arco",
+        "image": "/editor/banner-arco.svg"
+      },
+      {
+        "value": "bubble",
+        "label": "Texto num balão",
+        "image": "/editor/banner-balao.svg"
+      },
+      {
+        "value": "art",
+        "label": "Só a arte",
+        "image": "/editor/banner-arte.svg"
+      }
+    ],
+    "display": "images",
+    "help": "Sem imagem, o banner mostra um céu desenhado com as cores alegres.",
+    "default": "arch",
+    "group": "Banner principal"
+  },
+  {
+    "id": "categories_style",
+    "type": "select",
+    "label": "Estilo da lista de categorias",
+    "options": [
+      {
+        "value": "circles",
+        "label": "Círculos"
+      },
+      {
+        "value": "cards",
+        "label": "Cartões"
+      },
+      {
+        "value": "chips",
+        "label": "Etiquetas"
+      }
+    ],
+    "display": "buttons",
+    "default": "circles",
+    "group": "Categorias"
+  },
+  {
+    "id": "card_style",
+    "type": "select",
+    "label": "Estilo",
+    "options": [
+      {
+        "value": "bubble",
+        "label": "Cartão com sombra",
+        "image": "/editor/card-sombra.svg"
+      },
+      {
+        "value": "sticker",
+        "label": "Adesivo com contorno",
+        "image": "/editor/card-adesivo.svg"
+      },
+      {
+        "value": "soft",
+        "label": "Foto colorida, sem cartão",
+        "image": "/editor/card-colorido.svg"
+      }
+    ],
+    "display": "images",
+    "default": "bubble",
+    "group": "Card de produto"
+  },
+  {
+    "id": "card_ratio",
+    "type": "select",
+    "label": "Formato da foto",
+    "options": [
+      {
+        "value": "1 / 1",
+        "label": "Quadrada"
+      },
+      {
+        "value": "4 / 5",
+        "label": "Retrato"
+      },
+      {
+        "value": "3 / 4",
+        "label": "Alta"
+      }
+    ],
+    "display": "buttons",
+    "css": "--card-ratio",
+    "default": "1 / 1",
+    "group": "Card de produto"
+  },
+  {
+    "id": "card_tile",
+    "type": "select",
+    "label": "Fundo da foto",
+    "options": [
+      {
+        "value": "100%",
+        "label": "Cores alegres"
+      },
+      {
+        "value": "0%",
+        "label": "Superfície"
+      }
+    ],
+    "display": "buttons",
+    "css": "--card-tile",
+    "help": "Cores alegres alterna as quatro cores atrás das fotos.",
+    "default": "100%",
+    "group": "Card de produto"
+  },
+  {
+    "id": "card_fit",
+    "type": "select",
+    "label": "Ajuste da foto",
+    "options": [
+      {
+        "value": "contain",
+        "label": "Inteira"
+      },
+      {
+        "value": "cover",
+        "label": "Preenchendo"
+      }
+    ],
+    "display": "buttons",
+    "css": "--card-fit",
+    "default": "contain",
+    "group": "Card de produto"
+  },
+  {
+    "id": "card_padding",
+    "type": "number",
+    "label": "Respiro em volta da foto (%)",
+    "min": 0,
+    "max": 20,
+    "step": 1,
+    "css": "--card-padding",
+    "help": "Com a foto inteira.",
+    "default": 8,
+    "group": "Card de produto"
+  },
+  {
+    "id": "card_align",
+    "type": "select",
+    "label": "Alinhamento do texto",
+    "options": [
+      {
+        "value": "start",
+        "label": "Esquerda"
+      },
+      {
+        "value": "center",
+        "label": "Centro"
+      }
+    ],
+    "display": "buttons",
+    "css": "--card-align",
+    "default": "start",
+    "group": "Card de produto"
+  },
+  {
+    "id": "card_hover",
+    "type": "boolean",
+    "label": "Segunda foto ao passar o mouse",
+    "default": true,
+    "group": "Card de produto"
+  },
+  {
+    "id": "card_discount",
+    "type": "select",
+    "label": "Estrela de desconto",
+    "options": [
+      {
+        "value": "inline-grid",
+        "label": "Mostrar"
+      },
+      {
+        "value": "none",
+        "label": "Esconder"
+      }
+    ],
+    "display": "buttons",
+    "css": "--card-discount",
+    "default": "inline-grid",
+    "group": "Card de produto"
+  },
+  {
+    "id": "card_flags",
+    "type": "select",
+    "label": "Etiquetas do produto",
+    "options": [
+      {
+        "value": "flex",
+        "label": "Mostrar"
+      },
+      {
+        "value": "none",
+        "label": "Esconder"
+      }
+    ],
+    "display": "buttons",
+    "css": "--card-flags",
+    "default": "flex",
+    "group": "Card de produto"
+  },
+  {
+    "id": "card_rating",
+    "type": "select",
+    "label": "Nota das avaliações",
+    "options": [
+      {
+        "value": "inline-flex",
+        "label": "Mostrar"
+      },
+      {
+        "value": "none",
+        "label": "Esconder"
+      }
+    ],
+    "display": "buttons",
+    "css": "--card-rating",
+    "default": "inline-flex",
+    "group": "Card de produto"
+  },
+  {
+    "id": "card_pix",
+    "type": "select",
+    "label": "Preço no Pix",
+    "options": [
+      {
+        "value": "block",
+        "label": "Mostrar"
+      },
+      {
+        "value": "none",
+        "label": "Esconder"
+      }
+    ],
+    "display": "buttons",
+    "css": "--card-pix",
+    "help": "Quando a loja dá desconto no Pix.",
+    "default": "block",
+    "group": "Card de produto"
+  },
+  {
+    "id": "card_installments",
+    "type": "boolean",
+    "label": "Parcelas sem juros",
+    "help": "O número de parcelas sem juros das formas de pagamento da loja.",
+    "default": true,
+    "group": "Card de produto"
+  },
+  {
+    "id": "quick_buy",
+    "type": "boolean",
+    "label": "Botão + de compra rápida",
+    "help": "Nos produtos sem variação; nos outros, o card leva ao produto.",
+    "default": true,
+    "group": "Card de produto"
+  },
+  {
+    "id": "product_layout",
+    "type": "select",
+    "label": "Layout",
+    "options": [
+      {
+        "value": "columns",
+        "label": "Foto e compra lado a lado",
+        "image": "/editor/produto-colunas.svg"
+      },
+      {
+        "value": "card",
+        "label": "Cartão central",
+        "image": "/editor/produto-cartao.svg"
+      },
+      {
+        "value": "wide",
+        "label": "Foto larga",
+        "image": "/editor/produto-larga.svg"
+      }
+    ],
+    "display": "images",
+    "default": "columns",
+    "group": "Página de produto"
+  },
+  {
+    "id": "product_gallery",
+    "type": "select",
+    "label": "Fotos",
+    "options": [
+      {
+        "value": "dots",
+        "label": "Bolinhas embaixo",
+        "image": "/editor/galeria-bolinhas.svg"
+      },
+      {
+        "value": "side",
+        "label": "Miniaturas ao lado",
+        "image": "/editor/galeria-lateral.svg"
+      },
+      {
+        "value": "grid",
+        "label": "Todas em grade",
+        "image": "/editor/galeria-grade.svg"
+      }
+    ],
+    "display": "images",
+    "default": "dots",
+    "group": "Página de produto"
+  },
+  {
+    "id": "product_info",
+    "type": "select",
+    "label": "Descrição, detalhes e entrega",
+    "options": [
+      {
+        "value": "accordion",
+        "label": "Acordeão"
+      },
+      {
+        "value": "tabs",
+        "label": "Abas"
+      }
+    ],
+    "display": "buttons",
+    "help": "Vale quando a seção do produto usa o layout \"Acordeão ou abas\".",
+    "default": "accordion",
+    "group": "Página de produto"
+  },
+  {
+    "id": "listing_filters",
+    "type": "select",
+    "label": "Filtros",
+    "options": [
+      {
+        "value": "drawer",
+        "label": "Num painel"
+      },
+      {
+        "value": "sidebar",
+        "label": "Na lateral"
+      },
+      {
+        "value": "top",
+        "label": "Em etiquetas no topo"
+      },
+      {
+        "value": "hidden",
+        "label": "Sem filtros"
+      }
+    ],
+    "display": "buttons",
+    "default": "drawer",
+    "group": "Vitrine e busca"
+  },
+  {
+    "id": "logo_width",
+    "type": "number",
+    "label": "Largura do logo (px)",
+    "min": 60,
+    "max": 260,
+    "step": 5,
+    "css": "--logo-width",
+    "default": 130,
+    "group": "Logo"
+  },
+  {
+    "id": "logo_filter",
+    "type": "select",
+    "label": "Cor do logo",
+    "options": [
+      {
+        "value": "none",
+        "label": "Original"
+      },
+      {
+        "value": "brightness(0) invert(1)",
+        "label": "Branco"
+      },
+      {
+        "value": "brightness(0)",
+        "label": "Preto"
+      }
+    ],
+    "display": "buttons",
+    "css": "--logo-filter",
+    "default": "none",
+    "group": "Logo"
+  },
+  {
+    "id": "footer_logo_filter",
+    "type": "select",
+    "label": "Cor do logo no rodapé",
+    "options": [
+      {
+        "value": "none",
+        "label": "Original"
+      },
+      {
+        "value": "brightness(0) invert(1)",
+        "label": "Branco"
+      },
+      {
+        "value": "brightness(0)",
+        "label": "Preto"
+      }
+    ],
+    "display": "buttons",
+    "css": "--footer-logo-filter",
+    "default": "none",
+    "group": "Logo"
+  },
+  {
+    "id": "footer_style",
+    "type": "select",
+    "label": "Estilo",
+    "options": [
+      {
+        "value": "playground",
+        "label": "Colunas com nuvens",
+        "image": "/editor/rodape-nuvens.svg"
+      },
+      {
+        "value": "band",
+        "label": "Faixa de vantagens",
+        "image": "/editor/rodape-faixa.svg"
+      },
+      {
+        "value": "centered",
+        "label": "Centralizado",
+        "image": "/editor/rodape-centro.svg"
+      }
+    ],
+    "display": "images",
+    "help": "As vantagens da faixa ficam na seção do rodapé.",
+    "default": "playground",
+    "group": "Rodapé"
+  },
+  {
+    "id": "cart_layout",
+    "type": "select",
+    "label": "Formato",
+    "options": [
+      {
+        "value": "drawer",
+        "label": "Gaveta"
+      },
+      {
+        "value": "modal",
+        "label": "Janela"
+      },
+      {
+        "value": "dropdown",
+        "label": "Sob o ícone"
+      }
+    ],
+    "display": "buttons",
+    "default": "drawer",
+    "group": "Carrinho"
+  },
+  {
+    "id": "cart_title",
+    "type": "text",
+    "label": "Nome do carrinho",
+    "default": "Sua sacola",
+    "group": "Carrinho"
+  },
+  {
+    "id": "cart_button",
+    "type": "text",
+    "label": "Texto do botão de finalizar",
+    "default": "Finalizar compra",
+    "group": "Carrinho"
+  },
+  {
+    "id": "cart_item_savings",
+    "type": "boolean",
+    "label": "Mostrar quanto cada produto ficou mais barato",
+    "default": true,
+    "group": "Carrinho"
+  },
+  {
+    "id": "cart_savings",
+    "type": "boolean",
+    "label": "Mostrar o total economizado",
+    "default": true,
+    "group": "Carrinho"
+  },
+  {
+    "id": "cart_empty_text",
+    "type": "richtext",
+    "label": "Texto da sacola vazia",
+    "default": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Que tal dar uma olhada nas novidades?"
+          }
+        ]
+      }
+    ],
+    "group": "Carrinho"
+  },
+  {
+    "id": "cart_empty_button",
+    "type": "text",
+    "label": "Botão da sacola vazia",
+    "default": "Ver as novidades",
+    "group": "Carrinho"
+  },
+  {
+    "id": "cart_empty_link",
+    "type": "url",
+    "label": "Link do botão",
+    "default": "/",
+    "group": "Carrinho"
+  },
+  {
+    "id": "lp_offer",
+    "type": "select",
+    "label": "Bloco de compra",
+    "options": [
+      {
+        "value": "card",
+        "label": "Num cartão sobre o céu",
+        "image": "/editor/lp-cartao.svg"
+      },
+      {
+        "value": "split",
+        "label": "Lado a lado, sem cartão",
+        "image": "/editor/lp-lado.svg"
+      }
+    ],
+    "display": "images",
+    "default": "card",
+    "group": "Landing page"
+  },
+  {
+    "id": "lp_sections",
+    "type": "select",
+    "label": "Seções",
+    "options": [
+      {
+        "value": "soft",
+        "label": "Em cartões"
+      },
+      {
+        "value": "bands",
+        "label": "Em faixas coloridas"
+      }
+    ],
+    "display": "buttons",
+    "help": "Como as seções do tema se arrumam na landing page.",
+    "default": "soft",
+    "group": "Landing page"
+  },
+  {
+    "id": "lp_countdown",
+    "type": "select",
+    "label": "Contagem regressiva",
+    "options": [
+      {
+        "value": "bubbles",
+        "label": "Números em bolhas"
+      },
+      {
+        "value": "strip",
+        "label": "Faixa fina"
+      }
+    ],
+    "display": "buttons",
+    "default": "bubbles",
+    "group": "Landing page"
+  },
+  {
+    "id": "lp_guarantees",
+    "type": "select",
+    "label": "Garantias",
+    "options": [
+      {
+        "value": "cards",
+        "label": "Cartões coloridos"
+      },
+      {
+        "value": "seals",
+        "label": "Selos redondos"
+      }
+    ],
+    "display": "buttons",
+    "default": "cards",
+    "group": "Landing page"
+  },
+  {
+    "id": "lp_reviews",
+    "type": "select",
+    "label": "Avaliações",
+    "options": [
+      {
+        "value": "bubbles",
+        "label": "Balões"
+      },
+      {
+        "value": "list",
+        "label": "Lista"
+      }
+    ],
+    "display": "buttons",
+    "default": "bubbles",
+    "group": "Landing page"
+  },
+  {
+    "id": "lp_button",
+    "type": "color",
+    "label": "Fundo do botão de compra",
+    "css": "--c-lp-button",
+    "help": "O botão do bloco de compra e o da barra fixa, na landing page.",
+    "default": "#FF8A73",
+    "group": "Landing page"
+  },
+  {
+    "id": "lp_button_text",
+    "type": "color",
+    "label": "Texto do botão de compra",
+    "css": "--c-lp-button-text",
+    "default": "#2A1F33",
+    "group": "Landing page"
+  },
+  {
+    "id": "buy_bar_style",
+    "type": "select",
+    "label": "Barra de compra fixa",
+    "options": [
+      {
+        "value": "pill",
+        "label": "Flutuante"
+      },
+      {
+        "value": "strip",
+        "label": "Faixa inteira"
+      }
+    ],
+    "display": "buttons",
+    "help": "A seção \"Barra de compra fixa\", no produto e na landing page.",
+    "default": "pill",
+    "group": "Landing page"
+  },
+  {
+    "id": "lp_trust",
+    "type": "list",
+    "label": "Garantias no bloco de compra",
+    "fields": [
+      {
+        "id": "icon",
+        "type": "select",
+        "label": "Ícone",
+        "options": [
+          {
+            "value": "truck",
+            "label": "Entrega",
+            "image": "/icons/truck.svg"
+          },
+          {
+            "value": "package",
+            "label": "Pacote",
+            "image": "/icons/package.svg"
+          },
+          {
+            "value": "return",
+            "label": "Troca",
+            "image": "/icons/return.svg"
+          },
+          {
+            "value": "card",
+            "label": "Cartão",
+            "image": "/icons/card.svg"
+          },
+          {
+            "value": "pix",
+            "label": "Pix",
+            "image": "/icons/pix.svg"
+          },
+          {
+            "value": "barcode",
+            "label": "Boleto",
+            "image": "/icons/barcode.svg"
+          },
+          {
+            "value": "lock",
+            "label": "Compra segura",
+            "image": "/icons/lock.svg"
+          },
+          {
+            "value": "shield",
+            "label": "Garantia",
+            "image": "/icons/shield.svg"
+          },
+          {
+            "value": "chat",
+            "label": "Atendimento",
+            "image": "/icons/chat.svg"
+          },
+          {
+            "value": "phone",
+            "label": "Telefone",
+            "image": "/icons/phone.svg"
+          },
+          {
+            "value": "gift",
+            "label": "Presente",
+            "image": "/icons/gift.svg"
+          },
+          {
+            "value": "clock",
+            "label": "Prazo",
+            "image": "/icons/clock.svg"
+          },
+          {
+            "value": "star",
+            "label": "Estrela",
+            "image": "/icons/star.svg"
+          },
+          {
+            "value": "heart",
+            "label": "Coração",
+            "image": "/icons/heart.svg"
+          },
+          {
+            "value": "leaf",
+            "label": "Natural",
+            "image": "/icons/leaf.svg"
+          },
+          {
+            "value": "cloud",
+            "label": "Macio",
+            "image": "/icons/cloud.svg"
+          },
+          {
+            "value": "sun",
+            "label": "Sol",
+            "image": "/icons/sun.svg"
+          },
+          {
+            "value": "moon",
+            "label": "Hora de dormir",
+            "image": "/icons/moon.svg"
+          },
+          {
+            "value": "balloon",
+            "label": "Festa",
+            "image": "/icons/balloon.svg"
+          },
+          {
+            "value": "shirt",
+            "label": "Roupa",
+            "image": "/icons/shirt.svg"
+          },
+          {
+            "value": "ruler",
+            "label": "Medidas",
+            "image": "/icons/ruler.svg"
+          },
+          {
+            "value": "hanger",
+            "label": "Cabide",
+            "image": "/icons/hanger.svg"
+          },
+          {
+            "value": "pencil",
+            "label": "Escola",
+            "image": "/icons/pencil.svg"
+          },
+          {
+            "value": "tag",
+            "label": "Etiqueta",
+            "image": "/icons/tag.svg"
+          },
+          {
+            "value": "percent",
+            "label": "Desconto",
+            "image": "/icons/percent.svg"
+          },
+          {
+            "value": "award",
+            "label": "Selo",
+            "image": "/icons/award.svg"
+          },
+          {
+            "value": "pin",
+            "label": "Endereço",
+            "image": "/icons/pin.svg"
+          },
+          {
+            "value": "store",
+            "label": "Loja física",
+            "image": "/icons/store.svg"
+          },
+          {
+            "value": "check",
+            "label": "Confirmado",
+            "image": "/icons/check.svg"
+          },
+          {
+            "value": "sparkle",
+            "label": "Novidade",
+            "image": "/icons/sparkle.svg"
+          }
+        ],
+        "display": "images",
+        "default": "check"
+      },
+      {
+        "id": "text",
+        "type": "text",
+        "label": "Texto"
+      }
+    ],
+    "max": 3,
+    "help": "Aparecem embaixo do botão de compra da landing page.",
+    "default": [
+      {
+        "icon": "truck",
+        "text": "Entrega para todo o Brasil"
+      },
+      {
+        "icon": "return",
+        "text": "Troca de tamanho facilitada"
+      },
+      {
+        "icon": "lock",
+        "text": "Pagamento seguro"
+      }
+    ],
+    "group": "Landing page"
+  }
+]

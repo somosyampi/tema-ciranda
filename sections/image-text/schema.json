@@ -1,0 +1,226 @@
+{
+  "name": "Imagem com texto",
+  "icon": "text-banners",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "banners",
+      "type": "banners",
+      "label": "Imagens",
+      "max": 2,
+      "group": "Conteúdo",
+      "help": "Com duas, a segunda aparece menor, sobre a primeira."
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Selo",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Feito para brincar, pensado para durar"
+    },
+    {
+      "id": "title_mark",
+      "type": "text",
+      "label": "Destaque do título",
+      "group": "Conteúdo",
+      "help": "Um trecho do título que ganha o sublinhado colorido.",
+      "default": "brincar"
+    },
+    {
+      "id": "text",
+      "type": "richtext",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Conte a história da sua marca: quem escolhe os tecidos, como as peças são pensadas e o cuidado em cada costura."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "help": "Vazio, o botão não aparece.",
+      "group": "Botões"
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botões"
+    },
+    {
+      "id": "cta2_label",
+      "type": "text",
+      "label": "Texto do segundo botão",
+      "help": "Um botão de contorno, ao lado do primeiro.",
+      "group": "Botões"
+    },
+    {
+      "id": "cta2_link",
+      "type": "url",
+      "label": "Link do segundo botão",
+      "group": "Botões"
+    },
+    {
+      "id": "flip",
+      "type": "boolean",
+      "label": "Imagem à direita",
+      "default": false,
+      "group": "Layout"
+    },
+    {
+      "id": "shape",
+      "type": "select",
+      "label": "Forma da imagem",
+      "options": [
+        {
+          "value": "blob",
+          "label": "Bolha"
+        },
+        {
+          "value": "arch",
+          "label": "Arco"
+        },
+        {
+          "value": "rounded",
+          "label": "Cantos redondos"
+        }
+      ],
+      "display": "buttons",
+      "default": "blob",
+      "group": "Layout"
+    },
+    {
+      "id": "media_width",
+      "type": "select",
+      "label": "Largura da imagem",
+      "options": [
+        {
+          "value": "narrow",
+          "label": "Estreita"
+        },
+        {
+          "value": "half",
+          "label": "Metade"
+        },
+        {
+          "value": "wide",
+          "label": "Larga"
+        }
+      ],
+      "display": "buttons",
+      "default": "half",
+      "group": "Layout"
+    },
+    {
+      "id": "valign",
+      "type": "select",
+      "label": "Texto na vertical",
+      "options": [
+        {
+          "value": "top",
+          "label": "Em cima"
+        },
+        {
+          "value": "center",
+          "label": "No meio"
+        },
+        {
+          "value": "bottom",
+          "label": "Embaixo"
+        }
+      ],
+      "display": "buttons",
+      "default": "center",
+      "group": "Layout"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "sky",
+          "label": "Cor alegre 1"
+        },
+        {
+          "value": "sun",
+          "label": "Cor alegre 2"
+        },
+        {
+          "value": "coral",
+          "label": "Cor alegre 3"
+        },
+        {
+          "value": "leaf",
+          "label": "Cor alegre 4"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "group": "Estilo",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções.",
+      "default": "bg"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "display": "buttons",
+      "group": "Estilo",
+      "default": "m"
+    }
+  ]
+}

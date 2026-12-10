@@ -1,0 +1,42 @@
+{
+  "sections": [
+    {
+      "id": "main",
+      "type": "product-main"
+    },
+    {
+      "id": "barra",
+      "type": "buy-bar"
+    },
+    {
+      "id": "junto",
+      "type": "product-combos"
+    },
+    {
+      "id": "tamanhos",
+      "type": "size-guide"
+    },
+    {
+      "id": "cuidados",
+      "type": "care"
+    },
+    {
+      "id": "confianca",
+      "type": "benefits",
+      "settings": {
+        "eyebrow": "Compre tranquila",
+        "title": "Por que mães e pais confiam",
+        "title_mark": "confiam",
+        "scheme": "surface"
+      }
+    },
+    {
+      "id": "feedback",
+      "type": "product-feedback"
+    },
+    {
+      "id": "related",
+      "type": "product-related"
+    }
+  ]
+}

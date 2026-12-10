@@ -1,0 +1,146 @@
+{
+  "name": "Kit com peças e economia",
+  "icon": "shirts-plus",
+  "pages": [
+    "landing"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "pieces",
+      "type": "number",
+      "label": "Quantas peças",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "help": "0 esconde o número. Com mais de uma peça, aparece o preço de cada uma.",
+      "default": 0,
+      "group": "Kit"
+    },
+    {
+      "id": "pieces_label",
+      "type": "text",
+      "label": "Nome das peças",
+      "default": "peças",
+      "group": "Kit"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "O que vem no kit",
+      "fields": [
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Peça"
+        }
+      ],
+      "max": 10,
+      "group": "Kit"
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Selo",
+      "default": "Preço de hoje",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Tudo o que você leva",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title_mark",
+      "type": "text",
+      "label": "Destaque do título",
+      "default": "você leva",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "default": "O preço, o desconto e a economia saem do cadastro do produto e mudam com ele.",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "help": "Leva ao bloco de compra.",
+      "default": "Quero o meu",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "sky",
+          "label": "Cor alegre 1"
+        },
+        {
+          "value": "sun",
+          "label": "Cor alegre 2"
+        },
+        {
+          "value": "coral",
+          "label": "Cor alegre 3"
+        },
+        {
+          "value": "leaf",
+          "label": "Cor alegre 4"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "group": "Estilo",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções.",
+      "default": "sky"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "display": "buttons",
+      "group": "Estilo",
+      "default": "m"
+    }
+  ]
+}

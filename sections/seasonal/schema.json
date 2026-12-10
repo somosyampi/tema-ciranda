@@ -1,0 +1,191 @@
+{
+  "name": "Banner de datas",
+  "icon": "calendar",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "manual": "O prazo da contagem regressiva é definido por você, e não pela loja. Use um prazo verdadeiro: prazo falso pode ser propaganda enganosa (Código de Defesa do Consumidor, art. 37).",
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Selo",
+      "default": "Dia das Crianças",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Presentes que fazem a festa",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title_mark",
+      "type": "text",
+      "label": "Destaque do título",
+      "help": "Um trecho do título que ganha o sublinhado colorido.",
+      "default": "a festa",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "default": "Separamos peças e kits para presentear, com embalagem caprichada e troca fácil depois da festa.",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "image",
+      "type": "image",
+      "label": "Imagem",
+      "help": "Sem imagem, aparece o desenho do tema escolhido.",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "theme",
+      "type": "select",
+      "label": "Desenho",
+      "options": [
+        {
+          "value": "kids",
+          "label": "Festa"
+        },
+        {
+          "value": "school",
+          "label": "Volta às aulas"
+        },
+        {
+          "value": "gifts",
+          "label": "Presentes"
+        },
+        {
+          "value": "night",
+          "label": "Noite"
+        }
+      ],
+      "display": "buttons",
+      "default": "kids",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "countdown",
+      "type": "boolean",
+      "label": "Mostrar a contagem",
+      "default": false,
+      "group": "Contagem regressiva"
+    },
+    {
+      "id": "ends_at",
+      "type": "datetime",
+      "label": "Termina em",
+      "visible_if": {
+        "countdown": true
+      },
+      "group": "Contagem regressiva"
+    },
+    {
+      "id": "countdown_title",
+      "type": "text",
+      "label": "Texto da contagem",
+      "visible_if": {
+        "countdown": true
+      },
+      "default": "Termina em",
+      "group": "Contagem regressiva"
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "help": "Vazio, o botão não aparece.",
+      "default": "Ver os presentes",
+      "group": "Botões"
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botões"
+    },
+    {
+      "id": "flip",
+      "type": "boolean",
+      "label": "Imagem à direita",
+      "group": "Layout",
+      "default": false
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "sky",
+          "label": "Cor alegre 1"
+        },
+        {
+          "value": "sun",
+          "label": "Cor alegre 2"
+        },
+        {
+          "value": "coral",
+          "label": "Cor alegre 3"
+        },
+        {
+          "value": "leaf",
+          "label": "Cor alegre 4"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "group": "Estilo",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções.",
+      "default": "coral"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "display": "buttons",
+      "group": "Estilo",
+      "default": "m"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Barra de compra fixa",
+  "icon": "card",
+  "pages": [
+    "product",
+    "landing"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "button",
+      "type": "text",
+      "label": "Texto do botão",
+      "help": "Vazio, o botão pede a variação do produto, como \"Escolher tamanho\"."
+    },
+    {
+      "id": "show_pix",
+      "type": "boolean",
+      "label": "Preço no Pix",
+      "default": true
+    }
+  ]
+}
