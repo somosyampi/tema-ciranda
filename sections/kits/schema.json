@@ -76,6 +76,24 @@
       "help": "Vazio, leva à página da coleção."
     },
     {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "side",
+          "label": "Texto ao lado"
+        },
+        {
+          "value": "top",
+          "label": "Texto em cima"
+        }
+      ],
+      "display": "buttons",
+      "group": "Layout",
+      "default": "side"
+    },
+    {
       "id": "scheme",
       "type": "select",
       "label": "Cores da seção",

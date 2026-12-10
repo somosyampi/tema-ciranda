@@ -98,6 +98,10 @@
           "label": "Bolha"
         },
         {
+          "value": "arch",
+          "label": "Arco"
+        },
+        {
           "value": "rounded",
           "label": "Cantos redondos"
         }

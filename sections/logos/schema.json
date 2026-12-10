@@ -1,0 +1,162 @@
+{
+  "name": "Visto em",
+  "icon": "grid-2-plus",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Visto em",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Logos",
+      "fields": [
+        {
+          "id": "name",
+          "type": "text",
+          "label": "Nome"
+        },
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Logo"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ],
+      "max": 16,
+      "group": "Conteúdo",
+      "help": "Revistas, portais e parceiros que já falaram da loja."
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "row",
+          "label": "Em linha"
+        },
+        {
+          "value": "marquee",
+          "label": "Passando"
+        }
+      ],
+      "display": "buttons",
+      "help": "Passando, a faixa corre devagar e para quando o visitante pede.",
+      "default": "row",
+      "group": "Layout"
+    },
+    {
+      "id": "height",
+      "type": "number",
+      "label": "Altura dos logos (px)",
+      "min": 20,
+      "max": 80,
+      "step": 2,
+      "default": 36,
+      "group": "Layout"
+    },
+    {
+      "id": "monochrome",
+      "type": "boolean",
+      "label": "Logos em tons de cinza",
+      "default": true,
+      "group": "Layout"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "sky",
+          "label": "Cor alegre 1"
+        },
+        {
+          "value": "sun",
+          "label": "Cor alegre 2"
+        },
+        {
+          "value": "coral",
+          "label": "Cor alegre 3"
+        },
+        {
+          "value": "leaf",
+          "label": "Cor alegre 4"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "group": "Estilo",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções.",
+      "default": "bg"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "display": "buttons",
+      "group": "Estilo",
+      "default": "s"
+    }
+  ]
+}

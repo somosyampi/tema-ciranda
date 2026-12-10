@@ -49,6 +49,7 @@
     "header_style": "ages",
     "header_sticky": true,
     "header_transparent": false,
+    "mobile_menu": "drawer",
     "hero_style": "arch",
     "categories_style": "circles",
     "card_style": "bubble",

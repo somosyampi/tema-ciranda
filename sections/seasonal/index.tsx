@@ -6,6 +6,8 @@ import Link from '../../src/shims/link'
 const ART: Record<string, string[]> = {
   school: ['pencil', 'star', 'pencil', 'spark', 'star'],
   kids: ['balloon', 'star', 'balloon', 'spark', 'heart'],
+  gifts: ['gift', 'star', 'gift', 'spark', 'heart'],
+  night: ['moon', 'star', 'spark', 'star', 'cloud'],
 }
 
 export default function Seasonal({ settings, store }: Props) {

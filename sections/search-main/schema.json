@@ -15,6 +15,24 @@
       "default": "Resultados para “{busca}”"
     },
     {
+      "id": "head_style",
+      "type": "select",
+      "label": "Topo",
+      "options": [
+        {
+          "value": "band",
+          "label": "Faixa colorida"
+        },
+        {
+          "value": "plain",
+          "label": "Simples"
+        }
+      ],
+      "display": "buttons",
+      "group": "Topo",
+      "default": "band"
+    },
+    {
       "id": "title_align",
       "type": "select",
       "label": "Alinhamento do título",

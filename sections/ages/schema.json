@@ -182,6 +182,10 @@
         {
           "value": "cards",
           "label": "Cartões"
+        },
+        {
+          "value": "pills",
+          "label": "Botões"
         }
       ],
       "display": "buttons",

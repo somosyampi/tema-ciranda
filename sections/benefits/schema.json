@@ -292,6 +292,10 @@
         {
           "value": "icons",
           "label": "Ícones em círculos"
+        },
+        {
+          "value": "list",
+          "label": "Lista"
         }
       ],
       "display": "buttons",

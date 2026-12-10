@@ -1,5 +1,5 @@
 import type { Banner } from '@yampi/store-components/lib/home'
-import { Actions, Art, Block, exampleBanner, isFirst, Marked, Rich, type Props } from '../../src/shared'
+import { Actions, Art, Block, Doodle, exampleBanner, isFirst, Marked, Rich, type Props } from '../../src/shared'
 
 export default function ImageText({ id, settings, store, model, preview }: Props) {
   const banners: Banner[] = (settings.banners.length || !preview ? settings.banners : [exampleBanner(-1)]).slice(0, 2)
@@ -19,6 +19,8 @@ export default function ImageText({ id, settings, store, model, preview }: Props
             {banners.map((banner, index) => (
               <Art key={banner.id} banner={banner} store={store} sizes={index ? '(min-width: 900px) 20vw, 40vw' : '(min-width: 900px) 50vw, 100vw'} priority={isFirst(model, id) && index === 0} portrait />
             ))}
+            <Doodle name="star" className="image-text-star" />
+            <Doodle name="cloud" className="image-text-cloud" />
           </div>
         )}
         <div className="image-text-body">
