@@ -9,5 +9,83 @@
     "img": [
       "https://i.ytimg.com"
     ]
+  },
+  "catalog": {
+    "description": "Tema de moda infantil e bebê, alegre e confiável: formas arredondadas, cores suaves e desenhos de nuvem, sol e estrela. Compra por idade e por tamanho, tabela de medidas, kits que economizam, garantia de troca e landing pages prontas para vender.",
+    "highlights": [
+      "Para moda infantil e bebê, com nuvens, sol e estrelas desenhados no tema",
+      "Abas de idade no cabeçalho e compra por idade e por tamanho",
+      "Tabela de medidas que abre ao lado do botão de compra",
+      "Kits que economizam, compre junto e desconto por quantidade",
+      "Garantia de troca em selo, depoimentos de pais e benefícios",
+      "Barra de compra fixa e landing pages com a compra num cartão",
+      "Três estilos prontos: Algodão, Pomar e Noite de estrelas",
+      "Cabeçalho, card, produto, banner e rodapé em três estilos cada"
+    ],
+    "segments": [
+      "moda"
+    ],
+    "features": [
+      "contagem-regressiva",
+      "guia-de-tamanhos",
+      "vitrine-com-abas",
+      "tela-cheia",
+      "cabecalho-fixo",
+      "segunda-foto",
+      "perguntas-frequentes",
+      "filtros-sem-recarregar",
+      "busca-com-sugestoes",
+      "compra-rapida",
+      "formatos-de-carrinho",
+      "layouts-de-galeria",
+      "barra-de-compra-fixa",
+      "video-do-produto",
+      "cashback",
+      "preco-por-quantidade",
+      "compre-junto",
+      "avaliacoes-e-perguntas",
+      "estoque-baixo",
+      "depoimentos",
+      "landing-pages",
+      "estilos-prontos"
+    ],
+    "changes": [
+      "Primeira versão do tema, com compra por idade e por tamanho, tabela de medidas, kits que economizam e landing pages."
+    ],
+    "demo": "https://tema-ciranda.yampi-store.com",
+    "images": [
+      {
+        "src": "catalogo/inicio-computador.webp",
+        "alt": "Página inicial no computador, com as abas de idade e o banner de céu desenhado em arco"
+      },
+      {
+        "src": "catalogo/inicio-celular.webp",
+        "alt": "Página inicial no celular, com as abas de idade e o banner em arco"
+      },
+      {
+        "src": "catalogo/produto-computador.webp",
+        "alt": "Página de produto no computador, com as fotos em bolinhas e o preço com Pix e parcelas"
+      },
+      {
+        "src": "catalogo/produto-celular.webp",
+        "alt": "Página de produto no celular"
+      },
+      {
+        "src": "catalogo/categoria-computador.webp",
+        "alt": "Categoria Bolsas no computador, com o topo colorido, atalhos e cards com o botão +"
+      },
+      {
+        "src": "catalogo/categoria-celular.webp",
+        "alt": "Categoria Bolsas no celular"
+      },
+      {
+        "src": "catalogo/landing-computador.webp",
+        "alt": "Landing page no computador, com o bloco de compra num cartão sobre o céu"
+      },
+      {
+        "src": "catalogo/landing-celular.webp",
+        "alt": "Landing page no celular"
+      }
+    ]
   }
 }
