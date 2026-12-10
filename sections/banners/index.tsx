@@ -17,7 +17,6 @@ export default function Banners({ id, settings, store, model, preview }: Props) 
           data-mosaic={mosaic || undefined}
           data-flip={settings.flip || undefined}
           data-mobile={settings.mobile}
-          data-frame={settings.frame || 'rounded'}
           tabIndex={settings.mobile === 'rail' ? 0 : undefined}
           aria-label={settings.mobile === 'rail' ? 'Banners' : undefined}
         >

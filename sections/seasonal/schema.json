@@ -58,14 +58,6 @@
         {
           "value": "school",
           "label": "Volta às aulas"
-        },
-        {
-          "value": "gifts",
-          "label": "Presentes"
-        },
-        {
-          "value": "night",
-          "label": "Noite"
         }
       ],
       "display": "buttons",

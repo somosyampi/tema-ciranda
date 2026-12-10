@@ -47,60 +47,6 @@
       ]
     },
     {
-      "id": "doodle",
-      "type": "select",
-      "label": "Desenho em cima",
-      "options": [
-        {
-          "value": "cloud",
-          "label": "Nuvem",
-          "image": "/editor/desenho-cloud.svg"
-        },
-        {
-          "value": "sun",
-          "label": "Sol",
-          "image": "/editor/desenho-sun.svg"
-        },
-        {
-          "value": "star",
-          "label": "Estrela",
-          "image": "/editor/desenho-star.svg"
-        },
-        {
-          "value": "spark",
-          "label": "Brilho",
-          "image": "/editor/desenho-spark.svg"
-        },
-        {
-          "value": "moon",
-          "label": "Lua",
-          "image": "/editor/desenho-moon.svg"
-        },
-        {
-          "value": "heart",
-          "label": "Coração",
-          "image": "/editor/desenho-heart.svg"
-        },
-        {
-          "value": "balloon",
-          "label": "Balão",
-          "image": "/editor/desenho-balloon.svg"
-        },
-        {
-          "value": "gift",
-          "label": "Presente",
-          "image": "/editor/desenho-gift.svg"
-        },
-        {
-          "value": "none",
-          "label": "Sem desenho",
-          "image": "/editor/desenho-none.svg"
-        }
-      ],
-      "display": "images",
-      "default": "star"
-    },
-    {
       "id": "cta_label",
       "type": "text",
       "label": "Texto do botão",

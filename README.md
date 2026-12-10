@@ -29,7 +29,7 @@ $ yampi theme push -m "Troca o título do banner"
 - **Estilos para escolher:** cabeçalho com abas de idade, com o logo numa nuvem ou compacto; banner em arco,
   num balão ou só a arte; card com sombra, adesivo ou colorido; produto lado a lado, em cartão central ou com
   a foto larga; rodapé com nuvens, com faixa de vantagens ou centralizado; carrinho em gaveta, janela ou sob o
-  ícone; filtros num painel, na lateral ou em etiquetas; categorias em círculos, cartões ou etiquetas; e o
+  ícone; filtros num painel ou na lateral; categorias em círculos ou em cartões; e o
   grupo "Landing page", com o bloco de compra, as seções, a contagem, as garantias, as avaliações, o botão e a
   barra fixa.
 - **Presets:** Algodão (o padrão: creme, azul-céu, amarelo-manteiga e coral), Pomar (verde-menta e laranja) e

@@ -11,7 +11,7 @@ export default function SearchMain({ settings, model }: Props) {
 
   if (model.page === 'search-empty')
     return (
-      <div className="listing" data-head={settings.head_style || 'band'}>
+      <div className="listing">
         <header className="listing-head wrap">
           <div className="listing-banner">
             <h1>Busca</h1>

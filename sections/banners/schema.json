@@ -65,24 +65,6 @@
       "group": "Layout"
     },
     {
-      "id": "frame",
-      "type": "select",
-      "label": "Moldura",
-      "options": [
-        {
-          "value": "rounded",
-          "label": "Cantos redondos"
-        },
-        {
-          "value": "sticker",
-          "label": "Adesivo com contorno"
-        }
-      ],
-      "display": "buttons",
-      "default": "rounded",
-      "group": "Layout"
-    },
-    {
       "id": "mobile",
       "type": "select",
       "label": "No celular",

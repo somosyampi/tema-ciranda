@@ -63,7 +63,6 @@ export default function Header({ settings, store, model }: Props) {
       data-style={style}
       data-sticky={global.header_sticky !== false || undefined}
       data-transparent={global.header_transparent || undefined}
-      data-mobile-menu={global.mobile_menu}
       data-divider={settings.divider !== false || undefined}
     >
       <div className="header-bar wrap">
@@ -192,11 +191,6 @@ export default function Header({ settings, store, model }: Props) {
             ))}
           </ul>
         )}
-        <span className="menu-art" aria-hidden="true">
-          <Doodle name="cloud" />
-          <Doodle name="star" />
-          <Doodle name="sun" />
-        </span>
       </nav>
     </header>
   )

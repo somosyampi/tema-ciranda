@@ -46,7 +46,7 @@ export default function Kits({ settings, store, preview }: Props) {
 
   return (
     <Block settings={settings} name="kits">
-      <div className="wrap kits-box" data-layout={settings.layout || 'side'}>
+      <div className="wrap kits-box">
         <div className="kits-intro">
           <Doodle name="gift" className="kits-doodle" />
           <Intro settings={settings} />

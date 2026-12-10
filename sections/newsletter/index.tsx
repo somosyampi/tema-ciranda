@@ -1,5 +1,5 @@
 import { whatsappUrl } from '@yampi/store-components/topbar'
-import { Block, Doodle, Hint, Icon, Marked, route, type Props } from '../../src/shared'
+import { Block, Hint, Icon, Marked, route, type Props } from '../../src/shared'
 import Link from '../../src/shims/link'
 
 export default function Newsletter({ settings, store, preview }: Props) {
@@ -13,11 +13,6 @@ export default function Newsletter({ settings, store, preview }: Props) {
     <Block settings={settings} name="newsletter">
       <div className="wrap">
         <div className="club-box" data-layout={settings.layout}>
-          <span className="club-art" aria-hidden="true">
-            <Doodle name="heart" />
-            <Doodle name="star" />
-            <Doodle name="balloon" />
-          </span>
           <div className="club-text">
             {settings.eyebrow && <p className="sticker">{settings.eyebrow}</p>}
             {settings.title && (

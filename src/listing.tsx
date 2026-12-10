@@ -49,7 +49,7 @@ export function ListingView({ model, listing, settings, empty, after }: Props) {
   const count = plural('{count} produto', '{count} produtos', listing.total)
 
   return (
-    <div data-yampi-listing="" className="listing" data-filters={facets.length ? filters : 'hidden'} data-align={settings.title_align} data-head={settings.head_style || 'band'}>
+    <div data-yampi-listing="" className="listing" data-filters={facets.length ? filters : 'hidden'} data-align={settings.title_align}>
       <header className="listing-head wrap">
         <div className="listing-banner">
           {settings.show_breadcrumbs && <Crumbs trail={found?.parent ? [{ name: found.parent.name, href: `/${found.parent.slug}` }] : []} current={listing.title} siteUrl={listing.siteUrl} />}
@@ -82,7 +82,6 @@ export function ListingView({ model, listing, settings, empty, after }: Props) {
             {filtering > 0 && <span className="filter-count">{filtering}</span>}
           </button>
         )}
-        {settings.show_count && <p className="listing-count">{count}</p>}
         <div className="sort">
           <button className="sort-toggle" popoverTarget={SORT_ID}>
             <span className="sort-label">Ordenar:</span> {current}

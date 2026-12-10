@@ -631,24 +631,6 @@
     "group": "Cabeçalho e menu"
   },
   {
-    "id": "mobile_menu",
-    "type": "select",
-    "label": "Menu no celular",
-    "options": [
-      {
-        "value": "drawer",
-        "label": "Gaveta"
-      },
-      {
-        "value": "fullscreen",
-        "label": "Tela cheia"
-      }
-    ],
-    "display": "buttons",
-    "default": "drawer",
-    "group": "Cabeçalho e menu"
-  },
-  {
     "id": "hero_style",
     "type": "select",
     "label": "Estilo",
@@ -686,10 +668,6 @@
       {
         "value": "cards",
         "label": "Cartões"
-      },
-      {
-        "value": "chips",
-        "label": "Etiquetas"
       }
     ],
     "display": "buttons",
@@ -995,10 +973,6 @@
       {
         "value": "sidebar",
         "label": "Na lateral"
-      },
-      {
-        "value": "top",
-        "label": "Em etiquetas no topo"
       },
       {
         "value": "hidden",

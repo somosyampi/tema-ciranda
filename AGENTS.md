@@ -66,7 +66,8 @@ este arquivo, como trabalhar no tema.
    `src/index.tsx` pré-carrega a fonte do texto.
 10. **Host externo** (imagem, iframe) que uma seção usa é declarado em `hosts`, no `theme.json`, e o build
     confere o formato.
-11. **Um CSS só,** sem framework: cada regra pesa em todas as páginas.
+11. **Um CSS só,** sem framework: cada regra pesa em todas as páginas. O `src/index.tsx` o serve sem comentários
+    nem espaços; o que passa disso é regra a tirar, não a esconder.
 12. **Número do lojista leva aviso.** Seção com prazo, contagem ou número que o lojista digita leva o `manual` no
     schema, como o banner de datas, e nada disso aparece por padrão como se fosse dado da loja. Depoimentos de
     exemplo só aparecem no editor.
@@ -90,8 +91,8 @@ desenha.
   são ilhas registradas no `src/client.tsx`. A compra aproveita o invólucro, os textos e o tamanho das fotos da
   página de produto (`sections/product-main/`). O botão do kit diz "Adicionar kit à sacola".
 - Seções do tema que valem na landing page: `benefits`, `bundle` (só nela), `buy-bar`, `care`, `size-guide`,
-  `testimonials`, `guarantee`, `faq`, `image-text`, `rich-text`, `video`, `banners`, `logos` e `trust-bar`. As
-  outras listam outros produtos ou levam a outras páginas da loja.
+  `testimonials`, `guarantee`, `faq`, `image-text`, `rich-text`, `video` e `banners`. As outras listam outros
+  produtos ou levam a outras páginas da loja.
 - Sem link, o botão das seções `benefits` e `guarantee` leva ao bloco de compra (`#comprar`), na landing page e
   no produto (`ctaHref`, em `src/shared.tsx`).
 
@@ -103,7 +104,7 @@ desenha.
   ordenação e paginação. Quando um link ou um formulário `GET` de dentro dela aponta para o mesmo caminho com
   outra busca, o script da plataforma troca só essa área, sem recarregar a página.
 - O painel de filtros é o `aside#filtros` do store-components; pelo `id`, ele volta aberto depois da troca.
-  No celular ele sobe de baixo; no computador fica num painel, na lateral ou em etiquetas no topo.
+  No celular ele sobe de baixo; no computador fica num painel ou na lateral.
 - Enquanto a página nova não chega, a área ganha `data-yampi-loading` e `aria-busy`: os cards viram o esqueleto,
   só em CSS, com a animação sob `prefers-reduced-motion: no-preference`.
 - Depois da troca, o `src/client.tsx` monta as ilhas da área nova (evento `yampi:listing`) e solta as que saíram
@@ -138,11 +139,11 @@ desenha.
 - **Variações:** cabeçalho com abas de idade, com o logo numa nuvem ou compacto; banner em arco, num balão ou
   só a arte, com o céu desenhado quando não há imagem; card com sombra, adesivo com contorno ou foto colorida
   sem cartão; produto lado a lado, em cartão central ou com a foto larga; rodapé com nuvens, com faixa de
-  vantagens ou centralizado; carrinho em gaveta, janela ou sob o ícone; filtros num painel, na lateral ou em
-  etiquetas; categorias em círculos, cartões ou etiquetas.
+  vantagens ou centralizado; carrinho em gaveta, janela ou sob o ícone; filtros num painel ou na lateral;
+  categorias em círculos ou em cartões.
 - **Presets:** Algodão (o padrão: creme e as quatro cores alegres, Fredoka, abas de idade, banner em arco, card
   com sombra, produto lado a lado com bolinhas), Pomar (menta e laranja, Baloo 2, logo na nuvem, banner num
-  balão, card colorido, produto em cartão central com miniaturas ao lado, filtros em etiquetas, bordas em onda)
+  balão, card colorido, produto em cartão central com miniaturas ao lado, categorias em cartões, bordas em onda)
   e Noite de estrelas (azul-noite e amarelo, cabeçalho compacto, só a arte com o céu de noite, card adesivo,
   foto larga em grade, filtros na lateral, botões de brinquedo).
 - **Fotos:** produto em fundo branco ou transparente: o tema mistura o branco com a cor alegre atrás dele

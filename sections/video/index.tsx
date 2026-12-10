@@ -1,5 +1,5 @@
 import { Video } from '@yampi/store-components/video'
-import { Block, Doodle, EXAMPLE_IMAGE, Hint, Intro, type Props } from '../../src/shared'
+import { Block, EXAMPLE_IMAGE, Hint, Intro, type Props } from '../../src/shared'
 
 export default function VideoSection({ settings, preview }: Props) {
   if (!settings.url && !preview) return null
@@ -16,8 +16,6 @@ export default function VideoSection({ settings, preview }: Props) {
               <img src={EXAMPLE_IMAGE} alt="" />
             </div>
           )}
-          <Doodle name="star" className="video-star" />
-          <Doodle name="cloud" className="video-cloud" />
         </div>
         {!settings.url && <Hint>Cole o endereço de um vídeo do YouTube no campo da seção.</Hint>}
       </div>
