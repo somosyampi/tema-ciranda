@@ -1,6 +1,6 @@
 {
   "name": "Ciranda",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "model": 2,
   "hosts": {
     "frame": [
@@ -50,7 +50,7 @@
       "estilos-prontos"
     ],
     "changes": [
-      "Mais espaço entre as linhas dos títulos: os acentos e as cedilhas não se encostam mais quando o título ocupa duas linhas ou mais."
+      "Todas as seções aparecem com ícone na lista do editor: algumas ficavam sem ele"
     ],
     "demo": "https://tema-ciranda.yampi-store.com",
     "images": [
