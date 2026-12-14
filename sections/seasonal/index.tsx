@@ -1,4 +1,4 @@
-import { LandingCountdown } from '@yampi/store-components/landing-countdown'
+import { LandingCountdown } from '@useyampi/store-components/landing-countdown'
 import { Block, Doodle, Marked, route, type Props } from '../../src/shared'
 import Image from '../../src/shims/image'
 import Link from '../../src/shims/link'

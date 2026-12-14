@@ -1,4 +1,4 @@
-import { Popular } from '@yampi/store-components/popular'
+import { Popular } from '@useyampi/store-components/popular'
 import { ListingView } from '../../src/listing'
 import { Doodle, type Props } from '../../src/shared'
 

@@ -1,5 +1,5 @@
-import { brl } from '@yampi/store-components/lib/format'
-import { Price } from '@yampi/store-components/price'
+import { brl } from '@useyampi/store-components/lib/format'
+import { Price } from '@useyampi/store-components/price'
 import { BUY_ID, Hint, type Props } from '../../src/shared'
 import Image from '../../src/shims/image'
 

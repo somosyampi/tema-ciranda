@@ -1,4 +1,4 @@
-import { brl } from '@yampi/store-components/lib/format'
+import { brl } from '@useyampi/store-components/lib/format'
 import { BUY_ID, Block, Doodle, Icon, Marked, PLAY, type Props, type Settings } from '../../src/shared'
 import Image from '../../src/shims/image'
 

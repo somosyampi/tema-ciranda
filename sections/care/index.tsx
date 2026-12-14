@@ -1,4 +1,4 @@
-import { specs } from '@yampi/store-components/lib/specs'
+import { specs } from '@useyampi/store-components/lib/specs'
 import { Block, Icon, Intro, play, Rich, type Props, type Settings } from '../../src/shared'
 
 const FABRIC = /compos|tecido|material|malha/i
