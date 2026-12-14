@@ -1,4 +1,4 @@
-import type { Banner } from '@yampi/store-components/lib/home'
+import type { Banner } from '@useyampi/store-components/lib/home'
 import { Actions, Art, Doodle, Icon, isFirst, Marked, Scene, type Props, type Settings } from '../../src/shared'
 
 export default function Hero({ id, settings, store, model }: Props) {
